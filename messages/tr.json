@@ -167,7 +167,7 @@
     },
     "portfolio": {
       "title": "Portföyümüz - WEB LAUNCH Projeleri",
-      "description": "Başarılı dijital projelerimizi ve dönüşümlerimizi keşfedin. WEB LAUNCH'un işletmelerin çevrimiçi başarıya ulaşmasına nasıl yardımcı olduğunu görün."
+      "description": "WEB LAUNCH'un tasarlayıp geliştirdiği sitelerden bir seçki: resmi okul sitesi, dil kursu, kafe ve mobilya atölyesi."
     },
     "process": {
       "title": "Sürecimiz - WEB LAUNCH",
@@ -2117,11 +2117,42 @@
   "portfolio": {
     "hero": {
       "title": "Portföyümüz",
-      "subtitle": "Başarılı projelerimizi ve dijital dönüşümlerimizi keşfedin"
+      "subtitle": "Sıfırdan tasarlayıp geliştirdiğimiz sitelerden bir seçki."
     },
-    "comingSoon": {
-      "title": "Heyecan Verici Projeler Yakında",
-      "description": "Şu anda portföyümüzü en son başarılı projelerimizle güncelliyoruz. İşletmelerin dijital varlıklarını dönüştürmelerine nasıl yardımcı olduğumuzu görmek için yakında tekrar kontrol edin."
+    "status": {
+      "live": "Yayındaki proje",
+      "concept": "Konsept demo"
+    },
+    "visit": "Siteyi görüntüle",
+    "newTab": "yeni sekmede açılır",
+    "previewAlt": "{title} sitesinin önizlemesi",
+    "projects": {
+      "samiFrasheri": {
+        "title": "\"Sami Frashëri\" Lisesi",
+        "category": "Eğitim · Resmi web sitesi",
+        "description": "Priştine'deki fen lisesinin resmi web sitesi: çok dilli, etkinlikler, duyurular ve medya için yönetim paneliyle."
+      },
+      "lllFrench": {
+        "title": "L&LL – Fransızca Kurs Merkezi",
+        "category": "Eğitim · Dil kursları",
+        "description": "Bir dil kursu için site: A1–B2 seviyeleri, DELF hazırlığı ve WhatsApp üzerinden hızlı kayıt."
+      },
+      "novaCaffe": {
+        "title": "Nova Caffe",
+        "category": "Yeme-içme · Kafe",
+        "description": "Nitelikli bir kafe için site: kategorili menü, mekânın hikâyesi ve masa rezervasyonu."
+      },
+      "mobileriaPisha": {
+        "title": "Mobileria Pisha",
+        "category": "Mobilya · Özel üretim",
+        "description": "Bir mobilya atölyesi için premium site: filtrelenebilir proje galerisi, çalışma süreci ve özel proje talepleri."
+      }
+    },
+    "note": "\"Konsept demo\" olarak işaretlenen projeler, tarzımızı ve kalitemizi göstermek için tasarlayıp geliştirdiğimiz sitelerdir; müşteri siparişi projeler değildir.",
+    "cta": {
+      "title": "İşletmeniz için böyle bir site mi istiyorsunuz?",
+      "description": "Bize işletmenizden bahsedin, size net bir teklif hazırlayalım.",
+      "button": "Projeye başla"
     }
   },
   "process": {
