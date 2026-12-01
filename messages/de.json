@@ -167,7 +167,7 @@
     },
     "portfolio": {
       "title": "Unser Portfolio - WEB LAUNCH Projekte",
-      "description": "Entdecken Sie unsere erfolgreichen digitalen Projekte und Transformationen. Sehen Sie, wie WEB LAUNCH Unternehmen zum Online-Erfolg verhilft."
+      "description": "Eine Auswahl von Websites, die WEB LAUNCH gestaltet und entwickelt hat: Schul-Website, Sprachschule, Café und Möbelwerkstatt."
     },
     "process": {
       "title": "Unser Prozess - WEB LAUNCH",
@@ -2117,11 +2117,42 @@
   "portfolio": {
     "hero": {
       "title": "Unser Portfolio",
-      "subtitle": "Entdecken Sie unsere erfolgreichen Projekte und digitalen Transformationen"
+      "subtitle": "Eine Auswahl von Websites, die wir von Grund auf gestaltet und entwickelt haben."
     },
-    "comingSoon": {
-      "title": "Spannende Projekte in Kürze",
-      "description": "Wir aktualisieren derzeit unser Portfolio mit unseren neuesten erfolgreichen Projekten. Schauen Sie bald wieder vorbei, um zu sehen, wie wir Unternehmen geholfen haben, ihre digitale Präsenz zu transformieren."
+    "status": {
+      "live": "Live-Projekt",
+      "concept": "Konzept-Demo"
+    },
+    "visit": "Website ansehen",
+    "newTab": "öffnet in neuem Tab",
+    "previewAlt": "Vorschau der Website {title}",
+    "projects": {
+      "samiFrasheri": {
+        "title": "Gymnasium „Sami Frashëri“",
+        "category": "Bildung · Offizielle Website",
+        "description": "Die offizielle Website des naturwissenschaftlichen Gymnasiums in Prishtina: mehrsprachig, mit Admin-Bereich für Aktivitäten, Mitteilungen und Medien."
+      },
+      "lllFrench": {
+        "title": "L&LL – Französisch-Sprachzentrum",
+        "category": "Bildung · Sprachkurse",
+        "description": "Website für eine Sprachschule: Niveaus A1–B2, DELF-Vorbereitung und schnelle Anmeldung über WhatsApp."
+      },
+      "novaCaffe": {
+        "title": "Nova Caffe",
+        "category": "Gastronomie · Café",
+        "description": "Website für ein Specialty-Café: Speisekarte nach Kategorien, Geschichte des Lokals und Tischreservierung."
+      },
+      "mobileriaPisha": {
+        "title": "Mobileria Pisha",
+        "category": "Möbel · Maßanfertigung",
+        "description": "Premium-Website für eine Möbelwerkstatt: filterbare Projektgalerie, Arbeitsprozess und Anfragen für Maßanfertigungen."
+      }
+    },
+    "note": "Als „Konzept-Demo“ markierte Projekte sind Websites, die wir zur Demonstration unseres Stils und unserer Qualität gestaltet und entwickelt haben – keine beauftragten Kundenprojekte.",
+    "cta": {
+      "title": "Möchten Sie eine solche Website für Ihr Unternehmen?",
+      "description": "Erzählen Sie uns von Ihrem Unternehmen und wir erstellen Ihnen ein klares Angebot.",
+      "button": "Projekt starten"
     }
   },
   "process": {
