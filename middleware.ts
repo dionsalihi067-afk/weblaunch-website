@@ -3,8 +3,9 @@ import { locales } from './i18n';
 
 export default createMiddleware({
   locales,
-  defaultLocale: 'en',
-  localePrefix: 'always'
+  defaultLocale: 'al',
+  localePrefix: 'always',
+  localeDetection: false
 });
 
 export const config = {
