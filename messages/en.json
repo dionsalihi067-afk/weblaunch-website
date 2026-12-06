@@ -179,7 +179,7 @@
     },
     "portfolio": {
       "title": "Our Portfolio - WEB LAUNCH Projects",
-      "description": "Explore our successful digital projects and transformations. See how WEB LAUNCH helps businesses achieve online success."
+      "description": "A selection of websites WEB LAUNCH has designed and built: an official school website, a language school, a café and a furniture workshop."
     },
     "process": {
       "title": "Our Process - WEB LAUNCH",
@@ -2848,11 +2848,42 @@
   "portfolio": {
     "hero": {
       "title": "Our Portfolio",
-      "subtitle": "Explore our successful projects and digital transformations"
+      "subtitle": "A selection of websites we designed and built from scratch."
     },
-    "comingSoon": {
-      "title": "Exciting Projects Coming Soon",
-      "description": "We're currently updating our portfolio with our latest successful projects. Check back soon to see how we've helped businesses transform their digital presence."
+    "status": {
+      "live": "Launched project",
+      "concept": "Concept demo"
+    },
+    "visit": "View live site",
+    "newTab": "opens in a new tab",
+    "previewAlt": "Preview of the {title} website",
+    "projects": {
+      "samiFrasheri": {
+        "title": "\"Sami Frashëri\" Gymnasium",
+        "category": "Education · Official website",
+        "description": "The official website of the natural sciences gymnasium in Prishtina: multilingual, with an admin dashboard for activities, announcements and media."
+      },
+      "lllFrench": {
+        "title": "L&LL – French Language Centre",
+        "category": "Education · Language courses",
+        "description": "A site for a language school: A1–B2 levels, DELF exam preparation and quick sign-up via WhatsApp."
+      },
+      "novaCaffe": {
+        "title": "Nova Caffe",
+        "category": "Hospitality · Café",
+        "description": "A site for a specialty café: categorised menu, the story of the place and table reservations."
+      },
+      "mobileriaPisha": {
+        "title": "Mobileria Pisha",
+        "category": "Furniture · Custom manufacturing",
+        "description": "A premium site for a furniture workshop: filterable project gallery, the work process and enquiries for custom projects."
+      }
+    },
+    "note": "Projects marked \"Concept demo\" are websites we designed and built to demonstrate our style and quality — they are not commissioned client projects.",
+    "cta": {
+      "title": "Want a website like this for your business?",
+      "description": "Tell us about your business and we'll prepare a clear proposal.",
+      "button": "Start your project"
     }
   },
   "process": {

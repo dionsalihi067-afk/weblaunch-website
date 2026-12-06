@@ -179,7 +179,7 @@
     },
     "portfolio": {
       "title": "Portofoli Ynë - Projektet WEB LAUNCH",
-      "description": "Eksploroni projektet tona të suksesshme digjitale dhe transformimet. Shikoni se si WEB LAUNCH ndihmon bizneset të arrijnë sukses online."
+      "description": "Një përzgjedhje e faqeve që WEB LAUNCH ka dizajnuar dhe ndërtuar: website zyrtar për arsim, kurse gjuhe, kafene dhe mobileri."
     },
     "process": {
       "title": "Procesi Ynë - WEB LAUNCH",
@@ -2500,11 +2500,42 @@
   "portfolio": {
     "hero": {
       "title": "Portofoli Ynë",
-      "subtitle": "Eksploroni projektet tona të suksesshme dhe transformimet digjitale"
+      "subtitle": "Një përzgjedhje e faqeve që kemi dizajnuar dhe ndërtuar nga zero."
     },
-    "comingSoon": {
-      "title": "Projekte Emocionuese së Shpejti",
-      "description": "Aktualisht po përditësojmë portofolinë tonë me projektet tona më të fundit të suksesshme. Kthehuni së shpejti për të parë se si kemi ndihmuar bizneset të transformojnë prezencën e tyre digjitale."
+    "status": {
+      "live": "Projekt i lansuar",
+      "concept": "Koncept demo"
+    },
+    "visit": "Shiko faqen live",
+    "newTab": "hapet në skedë të re",
+    "previewAlt": "Pamje e faqes {title}",
+    "projects": {
+      "samiFrasheri": {
+        "title": "Gjimnazi \"Sami Frashëri\"",
+        "category": "Arsim · Website zyrtar",
+        "description": "Faqja zyrtare e Gjimnazit të Shkencave Natyrore në Prishtinë: shumëgjuhëshe, me panel administrimi për aktivitete, njoftime dhe media."
+      },
+      "lllFrench": {
+        "title": "L&LL – Qendra e Kurseve të Frëngjishtes",
+        "category": "Arsim · Kurse gjuhe",
+        "description": "Faqe për një qendër kursesh: nivelet A1–B2, përgatitje për DELF dhe regjistrim i shpejtë përmes WhatsApp."
+      },
+      "novaCaffe": {
+        "title": "Nova Caffe",
+        "category": "Gastronomi · Kafene",
+        "description": "Faqe për një kafene speciale: menu me kategori, historia e lokalit dhe rezervim tavoline."
+      },
+      "mobileriaPisha": {
+        "title": "Mobileria Pisha",
+        "category": "Mobileri · Prodhim me porosi",
+        "description": "Faqe premium për një punëtori mobiljesh: galeri punimesh me filtra, procesi i punës dhe kontakt për projekte me porosi."
+      }
+    },
+    "note": "Projektet e shënuara \"Koncept demo\" janë faqe që i kemi dizajnuar dhe ndërtuar si demonstrim të stilit dhe cilësisë sonë, jo projekte të porositura nga klientë.",
+    "cta": {
+      "title": "Dëshironi një faqe të tillë për biznesin tuaj?",
+      "description": "Na tregoni për biznesin tuaj dhe ju përgatisim një propozim të qartë.",
+      "button": "Fillo projektin"
     }
   },
   "process": {

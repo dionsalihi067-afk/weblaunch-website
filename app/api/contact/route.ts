@@ -2,141 +2,74 @@ import { NextRequest, NextResponse } from 'next/server';
 import {
   createSubmission,
   createSubmissionId,
-  discardUploads,
   mapPreferredLanguageToLocale,
   readSubmissionFileBuffers,
   saveUploadedFile,
   type StoredFileMeta,
-  type SubmissionRecord,
 } from '@/lib/submissions/store';
-import {
-  acquireSubmissionLock,
-  buildSubmissionFingerprint,
-  checkRateLimit,
-  completeSubmissionLock,
-  releaseSubmissionLock,
-} from '@/lib/submissions/guard';
-import { StateStoreError } from '@/lib/submissions/kv';
 import { createLegalConsentRecord } from '@/lib/legal/versions';
-import { isEmailValid, isPhoneValid } from '@/lib/contact/validation';
-import { allServiceIds, isValidServiceId } from '@/lib/services/serviceData';
-import { getConfirmationOrigin } from '@/lib/deployment/environment';
-import { buildConfirmUrl, createMailTransporter, getSmtpConfig } from '@/lib/email/smtp';
+import { createMailTransporter, getAppUrl, getSmtpConfig } from '@/lib/email/smtp';
 import { buildClientReceiptEmail } from '@/lib/email/templates';
 import { buildTeamProjectEmail } from '@/lib/email/teamEmail';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
-/** Stays under the ~4.5 MB Vercel request body limit. */
-const MAX_REQUEST_BYTES = 4_500_000;
-const MAX_TOTAL_UPLOAD_BYTES = 4 * 1024 * 1024;
-const MAX_FILES = 10;
-const MAX_FORM_ENTRIES = 500;
-const MAX_SHORT_TEXT = 200;
-const MAX_LONG_TEXT = 5000;
-const HONEYPOT_FIELD = 'hp_website';
+const SERVICE_IDS = [
+  'website-development',
+  'branding',
+  'seo',
+  'google-business',
+  'social-setup',
+  'social-management',
+  'ads',
+  'email',
+  'lead-forms',
+  'maintenance',
+  'landing-pages',
+] as const;
 
 const isDev = process.env.NODE_ENV === 'development';
 
-type ErrorCode =
-  | 'config_error'
-  | 'invalid_request'
-  | 'validation_failed'
-  | 'consent_required'
-  | 'rejected'
-  | 'payload_too_large'
-  | 'rate_limited'
-  | 'in_progress'
-  | 'state_unavailable'
-  | 'email_unavailable'
-  | 'internal_error';
-
-function errorResponse(
-  code: ErrorCode,
-  message: string,
-  status: number,
-  extras: { fields?: string[]; cause?: unknown } = {}
-) {
-  const cause = extras.cause;
-  console.error('[contact API]', code, {
-    status,
-    ...(extras.fields ? { fields: extras.fields } : {}),
-    ...(cause ? { cause: describeError(cause) } : {}),
-  });
-
+function errorResponse(message: string, status: number, details?: unknown) {
+  console.error(`[contact API] ${message}`, details ?? '');
   return NextResponse.json(
     {
       success: false,
-      code,
       error: message,
-      ...(extras.fields ? { fields: extras.fields } : {}),
-      ...(isDev && cause ? { details: describeError(cause) } : {}),
+      ...(isDev && details
+        ? {
+            details:
+              details instanceof Error
+                ? {
+                    message: details.message,
+                    name: details.name,
+                    stack: details.stack,
+                  }
+                : details,
+          }
+        : {}),
     },
     { status }
   );
 }
 
-/** Error summary safe for logs: no credentials, recipients or submission content. */
-function describeError(error: unknown): Record<string, unknown> {
-  if (!(error instanceof Error)) return { message: String(error).slice(0, 200) };
-  const smtpError = error as Error & { code?: string; responseCode?: number; command?: string };
-  return {
-    name: error.name,
-    message: error.message.slice(0, 300),
-    ...(smtpError.code ? { code: smtpError.code } : {}),
-    ...(smtpError.responseCode ? { responseCode: smtpError.responseCode } : {}),
-    ...(smtpError.command ? { command: smtpError.command } : {}),
-  };
-}
-
-function getClientIp(request: NextRequest): string {
-  return (
-    request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ||
-    request.headers.get('x-real-ip')?.trim() ||
-    'unknown'
-  );
-}
-
-type ClientInfo = {
-  fullName: string;
-  businessName: string;
-  email: string;
-  phone: string;
-  country: string;
-  preferredLanguage: string;
-};
-
-function validateClientInfo(clientInfo: ClientInfo): string[] {
-  const invalid: string[] = [];
-  const required: Array<keyof ClientInfo> = [
-    'fullName',
-    'businessName',
-    'email',
-    'phone',
-    'country',
-    'preferredLanguage',
-  ];
-
-  for (const field of required) {
-    const value = clientInfo[field];
-    if (!value || value.length > MAX_SHORT_TEXT || /[\r\n]/.test(value)) {
-      invalid.push(field);
-    }
+function validateClientInfo(clientInfo: Record<string, string>) {
+  const errors: string[] = [];
+  if (!clientInfo.fullName?.trim()) errors.push('Full name is required');
+  if (!clientInfo.businessName?.trim()) errors.push('Business name is required');
+  if (!clientInfo.email?.trim()) errors.push('Email is required');
+  else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(clientInfo.email)) {
+    errors.push('Invalid email format');
   }
-
-  if (!invalid.includes('email') && (!isEmailValid(clientInfo.email) || clientInfo.email.length > 254)) {
-    invalid.push('email');
-  }
-  if (!invalid.includes('phone') && !isPhoneValid(clientInfo.phone)) {
-    invalid.push('phone');
-  }
-
-  return invalid;
+  if (!clientInfo.phone?.trim()) errors.push('Phone number is required');
+  if (!clientInfo.country?.trim()) errors.push('Country is required');
+  if (!clientInfo.preferredLanguage?.trim()) errors.push('Preferred language is required');
+  return errors;
 }
 
 function parseServiceKey(key: string): { serviceId: string; rest: string } | null {
-  for (const serviceId of allServiceIds) {
+  for (const serviceId of SERVICE_IDS) {
     const prefix = `${serviceId}_`;
     if (key.startsWith(prefix)) {
       return { serviceId, rest: key.slice(prefix.length) };
@@ -145,290 +78,227 @@ function parseServiceKey(key: string): { serviceId: string; rest: string } | nul
   return null;
 }
 
-function normalizeAnswer(raw: string): string {
-  try {
-    const json = JSON.parse(raw);
-    return Array.isArray(json) ? json.join(', ') : raw;
-  } catch {
-    return raw;
-  }
-}
-
-function stateErrorResponse(error: unknown) {
-  if (error instanceof StateStoreError) {
-    return errorResponse(
-      error.reason === 'not_configured' ? 'config_error' : 'state_unavailable',
-      'The contact service is temporarily unavailable. Please try again later or contact us directly.',
-      503,
-      { cause: error }
-    );
-  }
-  return errorResponse('internal_error', 'Something went wrong. Please try again.', 500, {
-    cause: error,
-  });
-}
-
 export async function POST(request: NextRequest) {
-  const clientIp = getClientIp(request);
-
-  let smtp;
   try {
-    smtp = getSmtpConfig();
-  } catch (envError) {
-    return errorResponse('config_error', 'The contact service is temporarily unavailable.', 503, {
-      cause: envError,
-    });
-  }
-
-  let confirmOrigin: string;
-  try {
-    confirmOrigin = getConfirmationOrigin();
-  } catch (originError) {
-    return errorResponse('config_error', 'The contact service is temporarily unavailable.', 503, {
-      cause: originError,
-    });
-  }
-
-  try {
-    if (!(await checkRateLimit(clientIp))) {
-      return errorResponse('rate_limited', 'Too many submissions. Please try again later.', 429);
-    }
-  } catch (stateError) {
-    return stateErrorResponse(stateError);
-  }
-
-  const contentLength = Number(request.headers.get('content-length') || 0);
-  if (contentLength > MAX_REQUEST_BYTES) {
-    return errorResponse('payload_too_large', 'Uploaded files are too large.', 413);
-  }
-
-  let formData: FormData;
-  try {
-    formData = await request.formData();
-  } catch (parseError) {
-    return errorResponse('invalid_request', 'Invalid form submission.', 400, { cause: parseError });
-  }
-
-  const field = (name: string) => String(formData.get(name) ?? '').trim();
-
-  if (field(HONEYPOT_FIELD)) {
-    return errorResponse('rejected', 'Submission rejected.', 400);
-  }
-
-  const clientInfo: ClientInfo = {
-    fullName: field('fullName'),
-    businessName: field('businessName'),
-    email: field('email'),
-    phone: field('phone'),
-    country: field('country'),
-    preferredLanguage: field('preferredLanguage'),
-  };
-
-  const invalidFields = validateClientInfo(clientInfo);
-
-  let selectedServices: string[] = [];
-  try {
-    const parsed = JSON.parse(field('selectedServices') || '[]');
-    if (Array.isArray(parsed)) selectedServices = [...new Set(parsed.map(String))];
-  } catch {
-    selectedServices = [];
-  }
-  if (selectedServices.length === 0 || !selectedServices.every(isValidServiceId)) {
-    invalidFields.push('selectedServices');
-  }
-
-  const additionalNotes = field('additionalNotes');
-  if (additionalNotes.length > MAX_LONG_TEXT) invalidFields.push('additionalNotes');
-
-  if (invalidFields.length > 0) {
-    return errorResponse('validation_failed', 'Please check the highlighted fields.', 400, {
-      fields: invalidFields,
-    });
-  }
-
-  if (field('legalConsentAccepted').toLowerCase() !== 'true') {
-    return errorResponse(
-      'consent_required',
-      'You must accept the Privacy Policy and Terms & Conditions to submit.',
-      400
-    );
-  }
-
-  const serviceAnswers: Record<string, Record<string, string>> = {};
-  const sharedAnswers: Record<string, string> = {};
-  const pendingFiles: Array<{ file: File; fieldKey: string }> = [];
-  let entryCount = 0;
-  let totalUploadBytes = 0;
-  const tooLongAnswers: string[] = [];
-
-  for (const [key, value] of formData.entries()) {
-    entryCount += 1;
-    if (entryCount > MAX_FORM_ENTRIES) {
-      return errorResponse('invalid_request', 'Invalid form submission.', 400);
+    let smtp;
+    try {
+      smtp = getSmtpConfig();
+      console.log('[contact API] SMTP config loaded', {
+        host: smtp.host,
+        port: smtp.port,
+        user: smtp.user,
+        emailTo: smtp.emailTo,
+        passLength: smtp.pass.length,
+      });
+    } catch (envError) {
+      return errorResponse(
+        envError instanceof Error ? envError.message : 'Server configuration error',
+        500,
+        envError
+      );
     }
 
-    const isShared = key.startsWith('shared_');
-    const parsedKey = isShared ? null : parseServiceKey(key);
-    if (!isShared && !parsedKey) continue;
-    if (parsedKey && !selectedServices.includes(parsedKey.serviceId)) continue;
+    const formData = await request.formData();
 
-    if (value instanceof File) {
-      if (!value.name || value.size === 0) continue;
-      totalUploadBytes += value.size;
-      pendingFiles.push({ file: value, fieldKey: key });
-      continue;
+    const clientInfo = {
+      fullName: String(formData.get('fullName') || ''),
+      businessName: String(formData.get('businessName') || ''),
+      email: String(formData.get('email') || ''),
+      phone: String(formData.get('phone') || ''),
+      country: String(formData.get('country') || ''),
+      preferredLanguage: String(formData.get('preferredLanguage') || ''),
+    };
+
+    const validationErrors = validateClientInfo(clientInfo);
+    if (validationErrors.length > 0) {
+      return errorResponse('Validation failed', 400, validationErrors);
     }
 
-    const raw = String(value);
-    if (raw.length > MAX_LONG_TEXT) {
-      tooLongAnswers.push(key);
-      continue;
+    let selectedServices: string[] = [];
+    try {
+      selectedServices = JSON.parse(String(formData.get('selectedServices') || '[]'));
+      if (!Array.isArray(selectedServices) || selectedServices.length === 0) {
+        return errorResponse('At least one service must be selected', 400);
+      }
+    } catch (parseError) {
+      return errorResponse('Invalid selectedServices payload', 400, parseError);
     }
 
-    if (isShared) {
-      const questionId = key.replace(/^shared_/, '').replace(/_\d+$/, '');
-      sharedAnswers[questionId] = normalizeAnswer(raw);
-    } else if (parsedKey) {
-      if (!serviceAnswers[parsedKey.serviceId]) serviceAnswers[parsedKey.serviceId] = {};
-      serviceAnswers[parsedKey.serviceId][parsedKey.rest] = normalizeAnswer(raw);
+    const serviceAnswers: Record<string, Record<string, string>> = {};
+    const sharedAnswers: Record<string, string> = {};
+    const pendingFiles: Array<{ file: File; fieldKey: string }> = [];
+
+    for (const [key, value] of formData.entries()) {
+      if (key.startsWith('shared_')) {
+        const questionId = key.replace(/^shared_/, '').replace(/_\d+$/, '');
+        if (value instanceof File) {
+          if (!value.name || value.size === 0) continue;
+          pendingFiles.push({ file: value, fieldKey: key });
+          continue;
+        }
+        const raw = String(value);
+        try {
+          const json = JSON.parse(raw);
+          sharedAnswers[questionId] = Array.isArray(json) ? json.join(', ') : raw;
+        } catch {
+          sharedAnswers[questionId] = raw;
+        }
+        continue;
+      }
+
+      const parsed = parseServiceKey(key);
+      if (!parsed) continue;
+      const { serviceId, rest } = parsed;
+
+      if (value instanceof File) {
+        if (!value.name || value.size === 0) continue;
+        pendingFiles.push({ file: value, fieldKey: key });
+        continue;
+      }
+
+      if (!serviceAnswers[serviceId]) serviceAnswers[serviceId] = {};
+      const raw = String(value);
+      try {
+        const json = JSON.parse(raw);
+        serviceAnswers[serviceId][rest] = Array.isArray(json) ? json.join(', ') : raw;
+      } catch {
+        serviceAnswers[serviceId][rest] = raw;
+      }
     }
-  }
 
-  if (tooLongAnswers.length > 0) {
-    return errorResponse('validation_failed', 'Please check the highlighted fields.', 400, {
-      fields: tooLongAnswers,
-    });
-  }
+    const additionalNotes = String(formData.get('additionalNotes') || '');
+    const legalAccepted =
+      String(formData.get('legalConsentAccepted') || '').toLowerCase() === 'true';
+    if (!legalAccepted) {
+      return errorResponse(
+        'You must accept the Privacy Policy and Terms & Conditions to submit',
+        400
+      );
+    }
 
-  if (pendingFiles.length > MAX_FILES || totalUploadBytes > MAX_TOTAL_UPLOAD_BYTES) {
-    return errorResponse('payload_too_large', 'Uploaded files are too large.', 413);
-  }
+    const legalConsent = createLegalConsentRecord();
 
-  const fingerprint = buildSubmissionFingerprint({
-    email: clientInfo.email,
-    fullName: clientInfo.fullName,
-    businessName: clientInfo.businessName,
-    selectedServices,
-    additionalNotes,
-  });
-
-  let lock;
-  try {
-    lock = await acquireSubmissionLock(fingerprint);
-  } catch (stateError) {
-    return stateErrorResponse(stateError);
-  }
-  if (lock === 'done') {
-    console.info('[contact API] duplicate of an accepted submission');
-    return NextResponse.json({ success: true, code: 'duplicate' }, { status: 200 });
-  }
-  if (lock === 'pending') {
-    return errorResponse(
-      'in_progress',
-      'This request is already being processed. Please wait a moment.',
-      409
-    );
-  }
-
-  const submissionId = createSubmissionId();
-  let delivered: {
-    submission: SubmissionRecord;
-    rawToken: string;
-    transporter: Awaited<ReturnType<typeof createMailTransporter>>;
-  };
-
-  try {
-    const transporter = await createMailTransporter(smtp);
+    const locale = mapPreferredLanguageToLocale(clientInfo.preferredLanguage);
+    const submissionId = createSubmissionId();
 
     const storedFiles: StoredFileMeta[] = [];
     for (const item of pendingFiles) {
-      storedFiles.push(await saveUploadedFile(submissionId, item.file, item.fieldKey));
+      const meta = await saveUploadedFile(submissionId, item.file, item.fieldKey);
+      storedFiles.push(meta);
     }
 
     const { submission, rawToken } = await createSubmission({
       id: submissionId,
       clientInfo,
-      locale: mapPreferredLanguageToLocale(clientInfo.preferredLanguage),
+      locale,
       selectedServices,
       serviceAnswers,
       sharedAnswers,
       additionalNotes,
       files: storedFiles,
-      legalConsent: createLegalConsentRecord(),
+      legalConsent,
     });
+
+    let transporter;
+    try {
+      transporter = await createMailTransporter(smtp);
+      console.log('[contact API] Transport verified');
+    } catch (verifyError) {
+      console.error('[contact API] SMTP error (verify failed):', verifyError);
+      return errorResponse(
+        `SMTP verification failed: ${
+          verifyError instanceof Error ? verifyError.message : String(verifyError)
+        }`,
+        500,
+        verifyError
+      );
+    }
+
+    const clientIp =
+      request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ||
+      request.headers.get('x-real-ip')?.trim() ||
+      'Not available';
 
     const team = buildTeamProjectEmail(submission, { clientIp });
-    const attachments = await readSubmissionFileBuffers(submission);
-
-    await transporter.sendMail({
-      from: `"WEB LAUNCH" <${smtp.user}>`,
-      to: smtp.emailTo,
-      subject: team.subject,
-      text: team.text,
-      html: team.html,
-      replyTo: clientInfo.email,
-      attachments: attachments.length > 0 ? attachments : undefined,
-    });
-
-    delivered = { submission, rawToken, transporter };
-  } catch (deliveryError) {
-    discardUploads(submissionId);
-    try {
-      await releaseSubmissionLock(fingerprint);
-    } catch {
-      // The pending lock expires on its own within minutes.
-    }
-    return errorResponse(
-      'email_unavailable',
-      'We could not deliver your request right now. Please try again or contact us directly.',
-      503,
-      { cause: deliveryError }
-    );
-  }
-
-  // The team already has the inquiry: a state failure here must not turn it into an error.
-  try {
-    await completeSubmissionLock(fingerprint);
-  } catch (stateError) {
-    console.error('[contact API] could not record completed submission', {
-      submissionId,
-      cause: describeError(stateError),
-    });
-  }
-  console.info('[contact API] inquiry delivered', {
-    submissionId,
-    services: selectedServices.length,
-    files: pendingFiles.length,
-  });
-
-  // The inquiry is accepted once the team has it; the client receipt is best-effort.
-  const { submission, rawToken, transporter } = delivered;
-  let confirmationEmailSent = false;
-  try {
-    const receipt = buildClientReceiptEmail({
+    const uploadAttachments = await readSubmissionFileBuffers(submission);
+    const confirmUrl = `${getAppUrl()}/confirm?token=${rawToken}`;
+    const clientReceipt = buildClientReceiptEmail({
       locale: submission.locale,
       clientName: clientInfo.fullName,
-      confirmUrl: buildConfirmUrl(rawToken, confirmOrigin),
+      confirmUrl,
     });
-    await transporter.sendMail({
-      from: `"WEB LAUNCH" <${smtp.user}>`,
-      to: clientInfo.email,
-      subject: receipt.subject,
-      text: receipt.text,
-      html: receipt.html,
-    });
-    confirmationEmailSent = true;
-  } catch (receiptError) {
-    console.error('[contact API] confirmation email failed', {
-      submissionId,
-      cause: describeError(receiptError),
-    });
-  } finally {
-    transporter.close();
-  }
 
-  return NextResponse.json(
-    { success: true, code: 'accepted', confirmationEmailSent },
-    { status: 200 }
-  );
+    const senderFrom = `"WEB LAUNCH" <${smtp.user}>`;
+
+    // 1) Owner inquiry email
+    try {
+      console.log('[contact API] Sending owner email to:', smtp.emailTo);
+      const ownerResult = await transporter.sendMail({
+        from: senderFrom,
+        to: smtp.emailTo,
+        subject: team.subject,
+        text: team.text,
+        html: team.html,
+        replyTo: clientInfo.email,
+        attachments: uploadAttachments.length > 0 ? uploadAttachments : undefined,
+      });
+      console.log('[contact API] Owner email sent', {
+        messageId: ownerResult.messageId,
+        response: ownerResult.response,
+        accepted: ownerResult.accepted,
+        rejected: ownerResult.rejected,
+      });
+    } catch (ownerError) {
+      console.error('[contact API] SMTP error (owner email):', ownerError);
+      return errorResponse(
+        `Failed to send owner email: ${
+          ownerError instanceof Error ? ownerError.message : String(ownerError)
+        }`,
+        500,
+        ownerError
+      );
+    }
+
+    // 2) Client confirmation / receipt email
+    try {
+      console.log('[contact API] Sending client email to:', clientInfo.email);
+      const clientResult = await transporter.sendMail({
+        from: senderFrom,
+        to: clientInfo.email,
+        subject: clientReceipt.subject,
+        text: clientReceipt.text,
+        html: clientReceipt.html,
+      });
+      console.log('[contact API] Client email sent', {
+        recipient: clientInfo.email,
+        messageId: clientResult.messageId,
+        response: clientResult.response,
+        accepted: clientResult.accepted,
+        rejected: clientResult.rejected,
+      });
+    } catch (clientError) {
+      console.error('[contact API] SMTP error (client email):', clientError);
+      return errorResponse(
+        `Owner email was sent, but client confirmation failed: ${
+          clientError instanceof Error ? clientError.message : String(clientError)
+        }`,
+        500,
+        clientError
+      );
+    }
+
+    return NextResponse.json(
+      {
+        success: true,
+        message: 'emails_sent',
+      },
+      { status: 200 }
+    );
+  } catch (error) {
+    return errorResponse(
+      `Unexpected error: ${error instanceof Error ? error.message : String(error)}`,
+      500,
+      error
+    );
+  }
 }

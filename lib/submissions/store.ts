@@ -5,9 +5,7 @@ import {
   randomBytes,
   randomUUID,
 } from 'crypto';
-import { getDeploymentEnvironment, type DeploymentEnvironment } from '@/lib/deployment/environment';
 import type { LegalConsentRecord } from '@/lib/legal/versions';
-import { kv, stateKey, StateStoreError } from '@/lib/submissions/kv';
 
 export type SubmissionLocale = 'al' | 'en' | 'de' | 'fr' | 'it' | 'tr' | 'es';
 export type { LegalConsentRecord };
@@ -54,33 +52,24 @@ export interface SubmissionRecord {
 }
 
 const TOKEN_TTL_MS = 48 * 60 * 60 * 1000;
-const SUBMISSION_LOCALES: readonly SubmissionLocale[] = ['al', 'en', 'de', 'fr', 'it', 'tr', 'es'];
 
 const SENSITIVE_FIELD_PATTERN =
   /(password|passwd|secret|credential|bmPassword|loginPassword|facebookPassword|instagramPassword|tiktokPassword|linkedinPassword)/i;
 
-/**
- * Upload buffers live only for the duration of one request (attached to the
- * team email, then discarded) — never written to disk or shared state.
- */
+/** In-memory upload buffers — never written to disk (Vercel-safe). */
 const uploadBuffers = new Map<string, Map<string, Buffer>>();
 
-/**
- * Confirmation tokens are self-contained (AES-256-GCM sealed id/locale/expiry),
- * so any instance can validate them. Single-use state lives in the shared store.
- * Submission content is delivered by email and is not persisted server-side.
- */
+/** Process-local fallback when Redis/KV is not configured. */
+const consumedTokenHashes = new Set<string>();
+const memorySubmissions = new Map<string, SubmissionRecord>();
+
 type TokenPayloadV1 = {
   v: 1;
   id: string;
   locale: SubmissionLocale;
   exp: number;
   iat: number;
-  /** Issuing environment; tokens are only accepted there. Absent means production. */
-  env?: DeploymentEnvironment;
 };
-
-const DEPLOYMENT_ENVIRONMENTS: readonly DeploymentEnvironment[] = ['production', 'preview', 'development'];
 
 export function hashToken(token: string): string {
   return createHash('sha256').update(token).digest('hex');
@@ -149,15 +138,56 @@ export function splitSensitiveAnswers(
 }
 
 function getSealSecret(): Buffer {
-  const configured =
+  const raw =
     process.env.SUBMISSION_SECRET?.trim() ||
     process.env.SMTP_PASS?.trim() ||
-    process.env.NEXTAUTH_SECRET?.trim();
-  if (!configured && process.env.NODE_ENV === 'production') {
-    throw new Error('SUBMISSION_SECRET (or SMTP_PASS) must be set in production');
-  }
-  const raw = configured || 'weblaunch-dev-submission-secret';
+    process.env.NEXTAUTH_SECRET?.trim() ||
+    'weblaunch-dev-submission-secret';
   return createHash('sha256').update(raw).digest();
+}
+
+function getRedisConfig(): { url: string; token: string } | null {
+  const url = (
+    process.env.KV_REST_API_URL ||
+    process.env.UPSTASH_REDIS_REST_URL ||
+    ''
+  ).trim();
+  const token = (
+    process.env.KV_REST_API_TOKEN ||
+    process.env.UPSTASH_REDIS_REST_TOKEN ||
+    ''
+  ).trim();
+  if (!url || !token) return null;
+  return { url: url.replace(/\/$/, ''), token };
+}
+
+async function redisCommand(command: (string | number)[]): Promise<unknown> {
+  const cfg = getRedisConfig();
+  if (!cfg) return null;
+
+  try {
+    const res = await fetch(cfg.url, {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${cfg.token}`,
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify(command),
+      cache: 'no-store',
+    });
+
+    if (!res.ok) {
+      const text = await res.text().catch(() => '');
+      console.error('[submissions] Redis command failed', res.status, text);
+      return null;
+    }
+
+    const data = (await res.json()) as { result?: unknown };
+    return data.result ?? null;
+  } catch (err) {
+    console.error('[submissions] Redis request error', err);
+    return null;
+  }
 }
 
 function sealTokenPayload(payload: TokenPayloadV1): string {
@@ -184,19 +214,11 @@ function unsealTokenPayload(rawToken: string): TokenPayloadV1 | null {
     const iv = Buffer.from(ivB64, 'base64url');
     const data = Buffer.from(dataB64, 'base64url');
     const tag = Buffer.from(tagB64, 'base64url');
-    if (iv.length !== 12 || tag.length !== 16) return null;
     const decipher = createDecipheriv('aes-256-gcm', key, iv);
     decipher.setAuthTag(tag);
     const plaintext = Buffer.concat([decipher.update(data), decipher.final()]);
     const parsed = JSON.parse(plaintext.toString('utf8')) as TokenPayloadV1;
-    if (
-      parsed.v !== 1 ||
-      !parsed.id ||
-      !SUBMISSION_LOCALES.includes(parsed.locale) ||
-      typeof parsed.exp !== 'number' ||
-      typeof parsed.iat !== 'number' ||
-      (parsed.env !== undefined && !DEPLOYMENT_ENVIRONMENTS.includes(parsed.env))
-    ) {
+    if (parsed.v !== 1 || !parsed.id || !parsed.locale || !parsed.exp || !parsed.iat) {
       return null;
     }
     return parsed;
@@ -205,13 +227,13 @@ function unsealTokenPayload(rawToken: string): TokenPayloadV1 | null {
   }
 }
 
-function submissionFromPayload(
+function stubSubmissionFromPayload(
   payload: TokenPayloadV1,
   overrides: Partial<SubmissionRecord> = {}
 ): SubmissionRecord {
   return {
     id: payload.id,
-    tokenHash: '',
+    tokenHash: hashToken(''),
     createdAt: new Date(payload.iat).toISOString(),
     expiresAt: new Date(payload.exp).toISOString(),
     confirmed: false,
@@ -243,6 +265,67 @@ function submissionFromPayload(
   };
 }
 
+async function persistSubmissionRecord(submission: SubmissionRecord): Promise<void> {
+  memorySubmissions.set(submission.id, submission);
+
+  const ttlMs = Math.max(60_000, new Date(submission.expiresAt).getTime() - Date.now());
+  await redisCommand([
+    'SET',
+    `wl:sub:${submission.id}`,
+    JSON.stringify(submission),
+    'PX',
+    ttlMs,
+  ]);
+  await redisCommand([
+    'SET',
+    `wl:tok:${submission.tokenHash}`,
+    submission.id,
+    'PX',
+    ttlMs,
+  ]);
+}
+
+async function markTokenConsumed(
+  tokenHash: string,
+  expiresAtMs: number
+): Promise<'ok' | 'already'> {
+  const ttlMs = Math.max(60_000, expiresAtMs - Date.now());
+
+  if (getRedisConfig()) {
+    const redisResult = await redisCommand([
+      'SET',
+      `wl:consumed:${tokenHash}`,
+      '1',
+      'NX',
+      'PX',
+      ttlMs,
+    ]);
+
+    if (redisResult === 'OK') {
+      consumedTokenHashes.add(tokenHash);
+      return 'ok';
+    }
+
+    const existing = await redisCommand(['GET', `wl:consumed:${tokenHash}`]);
+    if (existing === '1' || existing === 1) {
+      consumedTokenHashes.add(tokenHash);
+      return 'already';
+    }
+
+    // Redis unreachable — fall through to process-local tracking
+  }
+
+  if (consumedTokenHashes.has(tokenHash)) return 'already';
+  consumedTokenHashes.add(tokenHash);
+  return 'ok';
+}
+
+async function isTokenConsumed(tokenHash: string): Promise<boolean> {
+  if (consumedTokenHashes.has(tokenHash)) return true;
+  const redisResult = await redisCommand(['GET', `wl:consumed:${tokenHash}`]);
+  return redisResult === '1' || redisResult === 1;
+}
+
 export async function saveUploadedFile(
   submissionId: string,
   file: File,
@@ -268,7 +351,6 @@ export async function saveUploadedFile(
   };
 }
 
-/** Builds the submission and its sealed confirmation token. Nothing is persisted. */
 export async function createSubmission(input: {
   id?: string;
   clientInfo: ClientInfoSnapshot;
@@ -290,14 +372,14 @@ export async function createSubmission(input: {
     locale: input.locale,
     exp: now + TOKEN_TTL_MS,
     iat: now,
-    env: getDeploymentEnvironment(),
   };
 
   const rawToken = sealTokenPayload(payload);
+  const tokenHash = hashToken(rawToken);
 
   const submission: SubmissionRecord = {
     id,
-    tokenHash: hashToken(rawToken),
+    tokenHash,
     createdAt: new Date(now).toISOString(),
     expiresAt: new Date(now + TOKEN_TTL_MS).toISOString(),
     confirmed: false,
@@ -315,6 +397,8 @@ export async function createSubmission(input: {
     legalConsent: input.legalConsent,
   };
 
+  await persistSubmissionRecord(submission);
+
   return { submission, rawToken };
 }
 
@@ -322,18 +406,30 @@ export function createSubmissionId(): string {
   return randomUUID();
 }
 
+export async function getSubmissionById(id: string): Promise<SubmissionRecord | null> {
+  const local = memorySubmissions.get(id);
+  if (local) return local;
+
+  const raw = await redisCommand(['GET', `wl:sub:${id}`]);
+  if (typeof raw === 'string' && raw) {
+    try {
+      const parsed = JSON.parse(raw) as SubmissionRecord;
+      memorySubmissions.set(id, parsed);
+      return parsed;
+    } catch {
+      return null;
+    }
+  }
+
+  return null;
+}
+
 export type ConfirmResult =
   | { status: 'success'; submission: SubmissionRecord }
   | { status: 'invalid' }
   | { status: 'expired'; submission?: SubmissionRecord }
-  | { status: 'already_confirmed'; submission: SubmissionRecord }
-  | { status: 'unavailable'; locale: SubmissionLocale };
+  | { status: 'already_confirmed'; submission: SubmissionRecord };
 
-/**
- * Validates a confirmation token and atomically marks it consumed in the shared
- * store. If the store is unavailable the token is left unconsumed so the link
- * can be retried, and `unavailable` is returned instead of a false result.
- */
 export async function confirmSubmissionByToken(rawToken: string): Promise<ConfirmResult> {
   if (!rawToken || typeof rawToken !== 'string') {
     return { status: 'invalid' };
@@ -345,52 +441,73 @@ export async function confirmSubmissionByToken(rawToken: string): Promise<Confir
     return { status: 'invalid' };
   }
 
-  let currentEnvironment: DeploymentEnvironment;
-  try {
-    currentEnvironment = getDeploymentEnvironment();
-  } catch {
-    console.error('[confirm] deployment environment misconfigured');
-    return { status: 'unavailable', locale: payload.locale };
-  }
-  if ((payload.env ?? 'production') !== currentEnvironment) {
-    return { status: 'invalid' };
-  }
-
   const tokenHash = hashToken(trimmed);
   const now = Date.now();
 
   if (now > payload.exp) {
-    return { status: 'expired', submission: submissionFromPayload(payload, { tokenHash }) };
+    return {
+      status: 'expired',
+      submission: stubSubmissionFromPayload(payload, {
+        tokenHash,
+        expiresAt: new Date(payload.exp).toISOString(),
+      }),
+    };
   }
 
-  let claimed: unknown;
-  try {
-    claimed = await kv([
-      'SET',
-      stateKey('consumed', tokenHash),
-      new Date(now).toISOString(),
-      'NX',
-      'PX',
-      Math.max(60_000, payload.exp - now),
-    ]);
-  } catch (error) {
-    if (error instanceof StateStoreError) {
-      console.error('[confirm] state store unavailable', { reason: error.reason });
-      return { status: 'unavailable', locale: payload.locale };
-    }
-    throw error;
+  const existing = await getSubmissionById(payload.id);
+  const base =
+    existing ||
+    stubSubmissionFromPayload(payload, {
+      tokenHash,
+      expiresAt: new Date(payload.exp).toISOString(),
+    });
+
+  if (
+    base.confirmed ||
+    base.tokenConsumed ||
+    (await isTokenConsumed(tokenHash))
+  ) {
+    return {
+      status: 'already_confirmed',
+      submission: {
+        ...base,
+        tokenHash,
+        confirmed: true,
+        tokenConsumed: true,
+        confirmedAt: base.confirmedAt || new Date(now).toISOString(),
+        locale: payload.locale,
+      },
+    };
   }
 
-  const confirmed = submissionFromPayload(payload, {
+  const consume = await markTokenConsumed(tokenHash, payload.exp);
+  if (consume === 'already') {
+    return {
+      status: 'already_confirmed',
+      submission: {
+        ...base,
+        tokenHash,
+        confirmed: true,
+        tokenConsumed: true,
+        confirmedAt: base.confirmedAt || new Date(now).toISOString(),
+        locale: payload.locale,
+      },
+    };
+  }
+
+  const updated: SubmissionRecord = {
+    ...base,
     tokenHash,
     confirmed: true,
-    tokenConsumed: true,
     confirmedAt: new Date(now).toISOString(),
-  });
+    tokenConsumed: true,
+    locale: payload.locale,
+    expiresAt: new Date(payload.exp).toISOString(),
+  };
 
-  return claimed === 'OK'
-    ? { status: 'success', submission: confirmed }
-    : { status: 'already_confirmed', submission: confirmed };
+  await persistSubmissionRecord(updated);
+
+  return { status: 'success', submission: updated };
 }
 
 export async function readSubmissionFileBuffers(
@@ -402,7 +519,7 @@ export async function readSubmissionFileBuffers(
   for (const file of submission.files) {
     const content = bucket?.get(file.storedName);
     if (!content) {
-      console.error('[submissions] Upload buffer missing for attachment');
+      console.error('[submissions] Upload buffer missing for:', file.storedName);
       continue;
     }
     attachments.push({
@@ -416,10 +533,6 @@ export async function readSubmissionFileBuffers(
   uploadBuffers.delete(submission.id);
 
   return attachments;
-}
-
-export function discardUploads(submissionId: string): void {
-  uploadBuffers.delete(submissionId);
 }
 
 /** Merge public + sensitive answers for internal team email only. */

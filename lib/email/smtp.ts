@@ -3,8 +3,6 @@ import { promisify } from 'util';
 import nodemailer from 'nodemailer';
 import type SMTPTransport from 'nodemailer/lib/smtp-transport';
 
-import { getConfirmationOrigin } from '@/lib/deployment/environment';
-
 const dnsLookup = promisify(dns.lookup);
 
 export interface SmtpConfig {
@@ -41,13 +39,13 @@ export function getSmtpConfig(): SmtpConfig {
   return { host, port, user, pass, emailTo };
 }
 
-/** Builds a confirmation link; the origin rules live in lib/deployment/environment.ts. */
-export function buildConfirmUrl(rawToken: string, origin: string = getConfirmationOrigin()): string {
-  const token = rawToken.trim();
-  if (token.length < 20) {
-    throw new Error('Confirmation token is missing or too short');
+export function getAppUrl(): string {
+  const url = (process.env.APP_URL || process.env.NEXT_PUBLIC_APP_URL || '').trim();
+  if (!url) {
+    // Dev fallback
+    return 'http://localhost:3000';
   }
-  return `${origin}/confirm?token=${encodeURIComponent(token)}`;
+  return url.replace(/\/$/, '');
 }
 
 async function resolveSmtpHost(hostname: string): Promise<{ host: string; servername: string }> {

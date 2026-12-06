@@ -179,7 +179,7 @@
     },
     "portfolio": {
       "title": "Il Nostro Portfolio - Progetti WEB LAUNCH",
-      "description": "Esplora i nostri progetti digitali di successo e le trasformazioni. Guarda come WEB LAUNCH aiuta le aziende a raggiungere il successo online."
+      "description": "Una selezione di siti progettati e sviluppati da WEB LAUNCH: sito ufficiale di un liceo, scuola di lingue, caffetteria e laboratorio di mobili."
     },
     "process": {
       "title": "Il Nostro Processo - WEB LAUNCH",
@@ -2500,11 +2500,42 @@
   "portfolio": {
     "hero": {
       "title": "Il Nostro Portfolio",
-      "subtitle": "Esplora i nostri progetti di successo e le trasformazioni digitali"
+      "subtitle": "Una selezione di siti che abbiamo progettato e sviluppato da zero."
     },
-    "comingSoon": {
-      "title": "Progetti Emozionanti in Arrivo",
-      "description": "Stiamo attualmente aggiornando il nostro portfolio con i nostri ultimi progetti di successo. Torna presto per vedere come abbiamo aiutato le aziende a trasformare la loro presenza digitale."
+    "status": {
+      "live": "Progetto online",
+      "concept": "Demo concept"
+    },
+    "visit": "Visita il sito",
+    "newTab": "si apre in una nuova scheda",
+    "previewAlt": "Anteprima del sito {title}",
+    "projects": {
+      "samiFrasheri": {
+        "title": "Liceo \"Sami Frashëri\"",
+        "category": "Istruzione · Sito ufficiale",
+        "description": "Il sito ufficiale del liceo scientifico di Prishtina: multilingue, con pannello di amministrazione per attività, avvisi e media."
+      },
+      "lllFrench": {
+        "title": "L&LL – Centro corsi di francese",
+        "category": "Istruzione · Corsi di lingua",
+        "description": "Sito per una scuola di lingue: livelli A1–B2, preparazione DELF e iscrizione rapida tramite WhatsApp."
+      },
+      "novaCaffe": {
+        "title": "Nova Caffe",
+        "category": "Ristorazione · Caffetteria",
+        "description": "Sito per una caffetteria specialty: menu per categorie, la storia del locale e prenotazione del tavolo."
+      },
+      "mobileriaPisha": {
+        "title": "Mobileria Pisha",
+        "category": "Arredamento · Su misura",
+        "description": "Sito premium per un laboratorio di mobili: galleria di lavori filtrabile, processo di lavoro e richieste per progetti su misura."
+      }
+    },
+    "note": "I progetti contrassegnati come \"Demo concept\" sono siti che abbiamo progettato e sviluppato per mostrare il nostro stile e la nostra qualità, non progetti commissionati da clienti.",
+    "cta": {
+      "title": "Vuoi un sito così per la tua attività?",
+      "description": "Raccontaci della tua attività e prepareremo una proposta chiara.",
+      "button": "Avvia il progetto"
     }
   },
   "process": {
