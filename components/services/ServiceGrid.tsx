@@ -5,6 +5,7 @@ import Link from 'next/link';
 import {
   Globe, Palette, Search, MapPin, Share2, MessageSquare,
   Target, Mail, FileText, Settings, Rocket, ArrowRight,
+  Bot, CalendarCheck, Zap,
 } from 'lucide-react';
 import { Stagger, StaggerItem } from '@/components/motion/Stagger';
 import PremiumCard from '@/components/ui/PremiumCard';
@@ -21,6 +22,9 @@ const iconMap = {
   fileText: FileText,
   settings: Settings,
   rocket: Rocket,
+  bot: Bot,
+  calendarCheck: CalendarCheck,
+  zap: Zap,
 };
 
 export default function ServiceGrid() {
@@ -39,6 +43,9 @@ export default function ServiceGrid() {
     { icon: 'fileText', slug: 'lead-forms', color: 'from-teal-500 to-emerald-500' },
     { icon: 'settings', slug: 'maintenance', color: 'from-slate-500 to-slate-700' },
     { icon: 'rocket', slug: 'landing-pages', color: 'from-primary-600 to-sky-400' },
+    { icon: 'bot', slug: 'ai-assistant', color: 'from-violet-500 to-purple-500' },
+    { icon: 'calendarCheck', slug: 'ai-bookings', color: 'from-indigo-500 to-violet-500' },
+    { icon: 'zap', slug: 'ai-lead-followup', color: 'from-fuchsia-500 to-pink-500' },
   ];
 
   return (

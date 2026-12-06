@@ -110,6 +110,18 @@
         "landing-pages": {
           "title": "Faqet e Uljes",
           "description": "Faqe me konvertim të lartë, të dizajnuara posaçërisht për fushata marketingu."
+        },
+        "ai-assistant": {
+          "title": "Asistent AI për Instagram, Messenger & Website",
+          "description": "Përgjigje automatike 24/7 për pyetjet e klientëve rreth orarit, menysë, vendndodhjes dhe më shumë. Kap emrat dhe kontaktet e klientëve."
+        },
+        "ai-bookings": {
+          "title": "Rezervime Automatike me AI",
+          "description": "Gjen oraret e lira dhe rezervon takime direkt në kalendarin e biznesit tuaj, pa ndërhyrje manuale."
+        },
+        "ai-lead-followup": {
+          "title": "Ndjekje e Menjëhershme e Lead-eve nga Reklamat",
+          "description": "Përgjigje automatike ndaj formularëve të reklamave në Facebook dhe Instagram. Ruan lead-et dhe njofton pronarin menjëherë."
         }
       }
     },
@@ -221,6 +233,18 @@
       "landing-pages": {
         "title": "Landing Pages Konvertim të Lartë | WEB LAUNCH",
         "description": "Rrit performancën e fushatave me landing pages të dizajnuara profesionalisht të fokusuara në konvertimin e vizitorëve në klientë."
+      },
+      "ai-assistant": {
+        "title": "Asistent AI për Instagram, Messenger & Website | WEB LAUNCH",
+        "description": "Përgjigje automatike 24/7 për klientët tuaj në Instagram, Messenger dhe website. Kap informacionet e klientëve dhe njofton stafin kur nevojitet."
+      },
+      "ai-bookings": {
+        "title": "Rezervime Automatike me AI | WEB LAUNCH",
+        "description": "Sistemi AI gjen oraret e lira dhe rezervon takime automatikisht në kalendarin e biznesit tuaj. Ideal për klinika, sallone bukurie dhe palestra."
+      },
+      "ai-lead-followup": {
+        "title": "Ndjekje Automatike e Lead-eve nga Reklamat | WEB LAUNCH",
+        "description": "Përgjigje e menjëhershme automatike ndaj formularëve të reklamave në Facebook dhe Instagram. Ruan lead-et dhe njofton pronarin."
       }
     },
     "detail": {
@@ -2049,6 +2073,365 @@
             "ideal": "Brande të konsoliduara që duan rezultate premium"
           }
         }
+      },
+      "ai-assistant": {
+        "hero": {
+          "title": "Asistent AI për Instagram, Messenger & Website",
+          "subtitle": "Përgjigje automatike 24/7 për klientët tuaj — informacion biznesi, orare, menu, lokacion dhe më shumë",
+          "cta": "Aktivizo Asistentin AI"
+        },
+        "problem": {
+          "title": "Klientët Presin Përgjigje të Menjëhershme",
+          "description": "Çdo mesazh pa përgjigje është një klient i humbur. Bizneset humbasin mundësi sepse nuk mund të përgjigjen 24/7 në Instagram, Messenger dhe website.",
+          "painPoints": [
+            "Mesazhe pa përgjigje gjatë natës dhe fundjavës",
+            "Klientë që ikin te konkurrenca kur nuk marrin përgjigje",
+            "Kohë e humbur duke iu përgjigjur pyetjeve të njëjta çdo ditë",
+            "Mundësi të humbura për shkak të vonesës në përgjigje"
+          ]
+        },
+        "solution": {
+          "title": "Asistenti Juaj AI që Punon 24/7",
+          "description": "Asistenti ynë AI përgjigjet menjëherë në Instagram, Messenger dhe website — jep informacion për biznesin, kap të dhënat e klientit dhe njofton pronarin.",
+          "differentiators": [
+            "Përgjigje të menjëhershme në çdo platformë",
+            "Kap emrin dhe kontaktin e klientit automatikisht",
+            "Njofton pronarin për çdo bisedë të re",
+            "Kalon te stafi kur nevojitet ndërhyrje njerëzore"
+          ]
+        },
+        "benefits": [
+          {
+            "icon": "Clock",
+            "title": "Disponueshmëri 24/7",
+            "description": "Asistenti AI përgjigjet në çdo orë — edhe natën, fundjavën dhe gjatë festave."
+          },
+          {
+            "icon": "MessageSquare",
+            "title": "Përgjigje të Menjëhershme",
+            "description": "Klientët marrin përgjigje brenda sekondave, jo orëve apo ditëve."
+          },
+          {
+            "icon": "UserPlus",
+            "title": "Kapje Automatike e Kontakteve",
+            "description": "Çdo klient i interesuar regjistrohet automatikisht me emër dhe kontakt."
+          },
+          {
+            "icon": "Bell",
+            "title": "Njoftim i Menjëhershëm",
+            "description": "Merrni njoftim për çdo bisedë të re direkt në telefonin tuaj."
+          },
+          {
+            "icon": "ArrowLeftRight",
+            "title": "Kalim te Stafi",
+            "description": "Kur klienti kërkon diçka specifike, AI-ja kalon bisedën te stafi juaj."
+          },
+          {
+            "icon": "Globe",
+            "title": "Shumë Platforma",
+            "description": "Funksionon njëkohësisht në Instagram, Messenger dhe website-in tuaj."
+          }
+        ],
+        "features": {
+          "included": [
+            "Konfigurimi i asistentit AI",
+            "Integrim me Instagram Direct",
+            "Integrim me Facebook Messenger",
+            "Chat widget për website",
+            "Përgjigje automatike për pyetjet e shpeshta",
+            "Kapje e emrit dhe kontaktit të klientit",
+            "Njoftim i pronarit për biseda të reja",
+            "Kalim i bisedës te stafi"
+          ],
+          "additional": [
+            "Përgjigje në shumë gjuhë",
+            "Raporte mujore të performancës",
+            "Personalizim i tonit të komunikimit",
+            "Integrim me sistemin e rezervimeve"
+          ]
+        },
+        "idealFor": [
+          {
+            "type": "Restorante & Kafene",
+            "description": "Përgjigje automatike për menunë, oraret, rezervimet dhe lokacionin — klientët informohen menjëherë."
+          },
+          {
+            "type": "Sallone Bukurie",
+            "description": "Informacion për shërbimet, çmimet dhe disponueshmërinë — pa pritur telefonatë."
+          },
+          {
+            "type": "Klinika & Kabinete",
+            "description": "Përgjigje për oraret, shërbimet dhe procedurën e rezervimit — 24 orë në ditë."
+          }
+        ],
+        "process": {
+          "steps": [
+            {
+              "title": "Konsultë Fillestare",
+              "description": "Kuptojmë biznesin tuaj, pyetjet e shpeshta të klientëve dhe tonin e komunikimit."
+            },
+            {
+              "title": "Konfigurimi i AI-së",
+              "description": "Programojmë asistentin me informacionet e biznesit tuaj dhe përgjigjet e duhura."
+            },
+            {
+              "title": "Integrim me Platformat",
+              "description": "Lidhim asistentin me Instagram, Messenger dhe website-in tuaj."
+            },
+            {
+              "title": "Testim & Lansim",
+              "description": "Testojmë biseda reale dhe lansojmë asistentin live."
+            },
+            {
+              "title": "Monitorim & Optimizim",
+              "description": "Monitorojmë performancën dhe përmirësojmë përgjigjet vazhdimisht."
+            }
+          ]
+        },
+        "cta": {
+          "title": "Gati për Asistentin Tuaj AI?",
+          "subtitle": "Le të automatizojmë komunikimin me klientët tuaj 24/7",
+          "primary": "Aktivizo AI",
+          "secondary": "Mëso Më Shumë"
+        }
+      },
+      "ai-bookings": {
+        "hero": {
+          "title": "Rezervime Automatike me AI",
+          "subtitle": "AI-ja gjen oraret e lira dhe rezervon takime direkt në kalendarin e biznesit tuaj — pa ndërhyrjen tuaj",
+          "cta": "Aktivizo Rezervimet AI"
+        },
+        "problem": {
+          "title": "Rezervimet Manuale Humbasin Kohë dhe Klientë",
+          "description": "Telefonatat e humbura, mesazhet pa përgjigje dhe konfuzionet me orare — sistemi manual i rezervimeve ju kushton klientë çdo ditë.",
+          "painPoints": [
+            "Telefonata të humbura gjatë orarit të punës",
+            "Kohë e shpenzuar duke kontrolluar oraret manualisht",
+            "Konfuzione me rezervime të dyfishta",
+            "Klientë që nuk presin dhe shkojnë diku tjetër"
+          ]
+        },
+        "solution": {
+          "title": "Sistemi i Rezervimeve që Punon Vetë",
+          "description": "AI-ja jonë kontrollon kalendarin tuaj, gjen oraret e lira dhe bën rezervimin automatikisht — klienti konfirmohet menjëherë.",
+          "differentiators": [
+            "Rezervim automatik direkt në kalendar",
+            "Konfirmim i menjëhershëm për klientin",
+            "Parandalim i rezervimeve të dyfishta",
+            "Funksionon 24/7 pa ndërhyrje manuale"
+          ]
+        },
+        "benefits": [
+          {
+            "icon": "Calendar",
+            "title": "Rezervim i Menjëhershëm",
+            "description": "Klientët rezervojnë në çast pa pritur përgjigje nga stafi."
+          },
+          {
+            "icon": "Clock",
+            "title": "Kursim Kohe",
+            "description": "Eliminon nevojën për telefonata dhe mesazhe mbi oraret."
+          },
+          {
+            "icon": "Shield",
+            "title": "Zero Mbivendosje",
+            "description": "AI-ja kontrollon oraret dhe parandalon rezervime të dyfishta."
+          },
+          {
+            "icon": "Bell",
+            "title": "Njoftim Automatik",
+            "description": "Merrni njoftim për çdo rezervim të ri menjëherë në telefon."
+          },
+          {
+            "icon": "RefreshCw",
+            "title": "Rikujtesa Automatike",
+            "description": "Klientët marrin rikujtesë para takimit për të ulur mungesën."
+          },
+          {
+            "icon": "BarChart",
+            "title": "Statistika Rezervimesh",
+            "description": "Raporte mbi numrin e rezervimeve, oraret më të popullarizuara dhe trendet."
+          }
+        ],
+        "features": {
+          "included": [
+            "Integrim me kalendarin e biznesit",
+            "Rezervim automatik i takimeve",
+            "Konfirmim i menjëhershëm për klientët",
+            "Parandalim i mbivendosjeve",
+            "Njoftim për pronarin",
+            "Rikujtesa automatike para takimit"
+          ],
+          "additional": [
+            "Integrim me sistemin e pagesave",
+            "Raporte mujore të performancës",
+            "Menaxhim i shumë vendndodhjeve",
+            "Personalizim i orarit të punës"
+          ]
+        },
+        "idealFor": [
+          {
+            "type": "Klinika Dentare",
+            "description": "Rezervime automatike për kontrolle, pastrime dhe trajtim — pa telefonatë."
+          },
+          {
+            "type": "Sallone Bukurie",
+            "description": "Klientët zgjedhin shërbimin dhe orarin e preferuar direkt përmes AI-së."
+          },
+          {
+            "type": "Palestra & Fizioterapi",
+            "description": "Rezervime për seanca trajnimi, fizioterapi ose konsulta — 24/7."
+          }
+        ],
+        "process": {
+          "steps": [
+            {
+              "title": "Analiza e Orarit",
+              "description": "Kuptojmë strukturën e orarit tuaj, shërbimet dhe kohëzgjatjen e çdo takimi."
+            },
+            {
+              "title": "Integrim me Kalendarin",
+              "description": "Lidhim AI-në me kalendarin tuaj të biznesit për sinkronizim në kohë reale."
+            },
+            {
+              "title": "Konfigurimi i Rregullave",
+              "description": "Vendosim rregullat — orare pune, pushime, kohëzgjatje takimesh, intervale."
+            },
+            {
+              "title": "Testim & Lansim",
+              "description": "Testojmë rezervime reale dhe lansojmë sistemin live."
+            },
+            {
+              "title": "Monitorim i Vazhdueshëm",
+              "description": "Monitorojmë performancën dhe optimizojmë procesin e rezervimeve."
+            }
+          ]
+        },
+        "cta": {
+          "title": "Gati për Rezervime Automatike?",
+          "subtitle": "Le të eliminojmë telfonatat dhe konfuzionet me orare",
+          "primary": "Aktivizo Rezervimet",
+          "secondary": "Mëso Më Shumë"
+        }
+      },
+      "ai-lead-followup": {
+        "hero": {
+          "title": "Ndjekje e Menjëhershme e Klientëve nga Reklamat",
+          "subtitle": "AI-ja përgjigjet automatikisht kur dikush plotëson formularin e reklamës në Facebook ose Instagram",
+          "cta": "Aktivizo Ndjekjen AI"
+        },
+        "problem": {
+          "title": "Klientët nga Reklamat Humbasin Pa Ndjekje",
+          "description": "Dikush plotëson formularin e reklamës suaj — por askush nuk e kontakton menjëherë. Sa më shumë vonohet përgjigja, aq më pak mundësi ka për shitje.",
+          "painPoints": [
+            "Klientë që plotësojnë formularin por nuk kontaktohen kurrë",
+            "Vonesë e madhe mes plotësimit dhe kontaktit të parë",
+            "Të dhëna klientësh që humbasin ose harrohen",
+            "Buxhet reklamash i shpenzuar pa rezultat real"
+          ]
+        },
+        "solution": {
+          "title": "Ndjekje Automatike Brenda Sekondave",
+          "description": "Kur dikush plotëson formularin e reklamës, AI-ja jonë përgjigjet menjëherë — ruan të dhënat, njofton pronarin dhe mban klientin të interesuar.",
+          "differentiators": [
+            "Përgjigje automatike brenda sekondave",
+            "Ruajtje e të dhënave të çdo klienti",
+            "Njoftim i menjëhershëm për pronarin",
+            "Rritje e normës së konvertimit nga reklamat"
+          ]
+        },
+        "benefits": [
+          {
+            "icon": "Zap",
+            "title": "Përgjigje Brenda Sekondave",
+            "description": "AI-ja kontakton klientin menjëherë pasi plotëson formularin — pa vonesë."
+          },
+          {
+            "icon": "Database",
+            "title": "Ruajtje Automatike",
+            "description": "Çdo lead ruhet automatikisht — asnjë klient nuk humbet."
+          },
+          {
+            "icon": "Bell",
+            "title": "Njoftim për Pronarin",
+            "description": "Merrni njoftim menjëherë kur dikush plotëson formularin e reklamës."
+          },
+          {
+            "icon": "TrendingUp",
+            "title": "Rritje e Konvertimeve",
+            "description": "Ndjekja e shpejtë rrit mundësinë e konvertimit deri në 3 herë."
+          },
+          {
+            "icon": "PieChart",
+            "title": "Raporte të Detajuara",
+            "description": "Shikoni sa klientë vijnë nga reklamat dhe sa konvertohen."
+          },
+          {
+            "icon": "Target",
+            "title": "ROI Më i Lartë",
+            "description": "Maksimizoni kthimin nga investimi në reklama duke mos humbur asnjë lead."
+          }
+        ],
+        "features": {
+          "included": [
+            "Integrim me Facebook Lead Ads",
+            "Integrim me Instagram Lead Ads",
+            "Përgjigje automatike e menjëhershme",
+            "Ruajtje e të dhënave të klientëve",
+            "Njoftim në kohë reale për pronarin",
+            "Panel menaxhimi i klientëve"
+          ],
+          "additional": [
+            "Integrim me CRM ekzistues",
+            "Raporte mujore të performancës",
+            "Ndjekje me email automatik",
+            "Segmentim i klientëve sipas reklamës"
+          ]
+        },
+        "idealFor": [
+          {
+            "type": "Klientë Aktualë të Reklamave",
+            "description": "Biznese që tashmë bëjnë reklama me WebLaunch dhe duan të maksimizojnë rezultatet."
+          },
+          {
+            "type": "Biznese me Volum të Lartë Klientësh",
+            "description": "Kompani që marrin shumë lead nga reklamat dhe nuk arrijnë t'i ndjekin manualisht."
+          },
+          {
+            "type": "Shërbime Profesionale",
+            "description": "Klinika, studio, agjenci dhe biznese që duan çdo lead t'i kthehet menjëherë."
+          }
+        ],
+        "process": {
+          "steps": [
+            {
+              "title": "Lidhja me Reklamat",
+              "description": "Lidhim AI-në me fushatat tuaja aktuale në Facebook dhe Instagram."
+            },
+            {
+              "title": "Konfigurimi i Mesazheve",
+              "description": "Krijojmë mesazhet automatike që dërgohen kur dikush plotëson formularin."
+            },
+            {
+              "title": "Integrim i Ruajtjes",
+              "description": "Konfigurojmë ruajtjen automatike të çdo lead në sistemin tuaj."
+            },
+            {
+              "title": "Testim & Lansim",
+              "description": "Testojmë rrjedhën e plotë dhe lansojmë ndjekjen automatike."
+            },
+            {
+              "title": "Monitorim & Raportim",
+              "description": "Monitorojmë performancën dhe ofrojmë raporte mbi rezultatet e ndjekjes."
+            }
+          ]
+        },
+        "cta": {
+          "title": "Gati për të Mos Humbur Asnjë Klient?",
+          "subtitle": "Le të sigurojmë që çdo lead nga reklamat merr përgjigje menjëherë",
+          "primary": "Aktivizo Ndjekjen",
+          "secondary": "Mëso Më Shumë"
+        }
       }
     },
     "common": {
@@ -2216,7 +2599,10 @@
         "email": "Konfigurimi i Email Biznesi",
         "lead-forms": "Formularët e Gjenerimit të Klientëve",
         "maintenance": "Mirëmbajtja e Faqes",
-        "landing-pages": "Faqet e Zbritjes"
+        "landing-pages": "Faqet e Zbritjes",
+        "ai-assistant": "Asistenti AI për Instagram, Messenger & Website",
+        "ai-bookings": "Rezervime Automatike me AI",
+        "ai-lead-followup": "Ndjekje e Menjëhershme e Lead-eve nga Reklamat"
       },
       "languages": {
         "albanian": "Shqip",

@@ -67,6 +67,24 @@ export const servicesConfig: Record<string, ServiceConfig> = {
     icon: 'Layout',
     color: 'from-primary-600 to-sky-400',
     category: 'development'
+  },
+  'ai-assistant': {
+    id: 'ai-assistant',
+    icon: 'Bot',
+    color: 'from-violet-500 to-purple-500',
+    category: 'ai'
+  },
+  'ai-bookings': {
+    id: 'ai-bookings',
+    icon: 'CalendarCheck',
+    color: 'from-indigo-500 to-violet-500',
+    category: 'ai'
+  },
+  'ai-lead-followup': {
+    id: 'ai-lead-followup',
+    icon: 'Zap',
+    color: 'from-fuchsia-500 to-pink-500',
+    category: 'ai'
   }
 };
 

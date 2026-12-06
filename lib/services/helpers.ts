@@ -20,6 +20,17 @@ import {
   Heart,
   Clock,
   Globe,
+  MessageSquare,
+  UserPlus,
+  Bell,
+  ArrowLeftRight,
+  Calendar,
+  RefreshCw,
+  BarChart,
+  Database,
+  PieChart,
+  Bot,
+  CalendarCheck,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -45,6 +56,17 @@ const icons: Record<string, LucideIcon> = {
   Heart,
   Clock,
   Globe,
+  MessageSquare,
+  UserPlus,
+  Bell,
+  ArrowLeftRight,
+  Calendar,
+  RefreshCw,
+  BarChart,
+  Database,
+  PieChart,
+  Bot,
+  CalendarCheck,
 };
 
 export function getServiceIcon(iconName: string): LucideIcon {

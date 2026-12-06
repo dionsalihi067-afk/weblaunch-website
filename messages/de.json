@@ -110,6 +110,18 @@
         "landing-pages": {
           "title": "Landingpages",
           "description": "Conversion-starke Seiten speziell für Marketingkampagnen."
+        },
+        "ai-assistant": {
+          "title": "KI-Assistent",
+          "description": "Automatische Antworten rund um die Uhr auf Instagram, Messenger und Ihrer Website."
+        },
+        "ai-bookings": {
+          "title": "KI-Buchungen",
+          "description": "Automatische Terminbuchung direkt in Ihrem Geschäftskalender — powered by KI."
+        },
+        "ai-lead-followup": {
+          "title": "KI-Lead-Nachverfolgung",
+          "description": "Sofortige automatische Nachverfolgung jedes Leads aus Ihren Facebook- & Instagram-Anzeigen."
         }
       }
     },
@@ -221,6 +233,18 @@
       "landing-pages": {
         "title": "Hochkonvertierende Landing Pages | WEB LAUNCH",
         "description": "Steigern Sie Kampagnen-Performance mit professionell gestalteten Landing Pages, die Besucher in Kunden konvertieren."
+      },
+      "ai-assistant": {
+        "title": "KI-Assistent für Instagram, Messenger & Website | WEB LAUNCH",
+        "description": "24/7 KI-gestützter Kundenassistent — beantwortet Fragen, erfasst Kontakte und benachrichtigt Sie auf Instagram, Messenger und Ihrer Website."
+      },
+      "ai-bookings": {
+        "title": "Automatische KI-Terminbuchung | WEB LAUNCH",
+        "description": "KI findet freie Termine und bucht direkt in Ihren Kalender. Keine Anrufe, kein Warten — automatische Buchungen rund um die Uhr."
+      },
+      "ai-lead-followup": {
+        "title": "Sofortige KI-Lead-Nachverfolgung aus Anzeigen | WEB LAUNCH",
+        "description": "Reagieren Sie automatisch auf jeden Facebook- und Instagram-Lead innerhalb von Sekunden. Leads speichern, Team benachrichtigen und Anzeigen-ROI maximieren."
       }
     },
     "detail": {
@@ -2049,6 +2073,365 @@
             "ideal": "Etablierte Marken mit Premium-Anspruch"
           }
         }
+      },
+      "ai-assistant": {
+        "hero": {
+          "title": "KI-Assistent für Instagram, Messenger & Website",
+          "subtitle": "Rund um die Uhr automatisierte Antworten für Ihre Kunden — Geschäftsinformationen, Öffnungszeiten, Speisekarte, Standort und mehr",
+          "cta": "KI-Assistent aktivieren"
+        },
+        "problem": {
+          "title": "Kunden erwarten sofortige Antworten",
+          "description": "Jede unbeantwortete Nachricht ist ein verlorener Kunde. Unternehmen verlieren Chancen, weil sie nicht rund um die Uhr auf Instagram, Messenger und ihrer Website antworten können.",
+          "painPoints": [
+            "Unbeantwortete Nachrichten nachts und am Wochenende",
+            "Kunden, die zur Konkurrenz wechseln, wenn sie keine Antwort erhalten",
+            "Zeitverschwendung durch die tägliche Beantwortung derselben Fragen",
+            "Verpasste Chancen durch Antwortverzögerungen"
+          ]
+        },
+        "solution": {
+          "title": "Ihr KI-Assistent, der rund um die Uhr arbeitet",
+          "description": "Unser KI-Assistent antwortet sofort auf Instagram, Messenger und Ihrer Website — liefert Geschäftsinformationen, erfasst Kundendaten und benachrichtigt Sie.",
+          "differentiators": [
+            "Sofortige Antworten auf jeder Plattform",
+            "Automatische Erfassung von Kundenname und Kontaktdaten",
+            "Benachrichtigung bei jedem neuen Gespräch",
+            "Übergabe an Mitarbeiter bei Bedarf"
+          ]
+        },
+        "benefits": [
+          {
+            "icon": "Clock",
+            "title": "Rund-um-die-Uhr Verfügbarkeit",
+            "description": "Der KI-Assistent antwortet zu jeder Zeit — nachts, am Wochenende und an Feiertagen."
+          },
+          {
+            "icon": "MessageSquare",
+            "title": "Sofortige Antworten",
+            "description": "Kunden erhalten Antworten innerhalb von Sekunden, nicht Stunden oder Tagen."
+          },
+          {
+            "icon": "UserPlus",
+            "title": "Automatische Lead-Erfassung",
+            "description": "Jeder interessierte Kunde wird automatisch mit Name und Kontaktdaten erfasst."
+          },
+          {
+            "icon": "Bell",
+            "title": "Sofortige Benachrichtigungen",
+            "description": "Erhalten Sie bei jedem neuen Gespräch eine Benachrichtigung direkt auf Ihr Handy."
+          },
+          {
+            "icon": "ArrowLeftRight",
+            "title": "Mitarbeiter-Übergabe",
+            "description": "Wenn ein Kunde etwas Bestimmtes benötigt, übergibt die KI nahtlos an Ihr Team."
+          },
+          {
+            "icon": "Globe",
+            "title": "Multi-Plattform",
+            "description": "Funktioniert gleichzeitig auf Instagram, Messenger und Ihrer Website."
+          }
+        ],
+        "features": {
+          "included": [
+            "Einrichtung und Konfiguration des KI-Assistenten",
+            "Instagram Direct Integration",
+            "Facebook Messenger Integration",
+            "Website-Chat-Widget",
+            "Automatisierte FAQ-Antworten",
+            "Erfassung von Kundenname und Kontaktdaten",
+            "Benachrichtigungen bei neuen Gesprächen",
+            "Gesprächsübergabe an Mitarbeiter"
+          ],
+          "additional": [
+            "Mehrsprachige Antworten",
+            "Monatliche Leistungsberichte",
+            "Anpassung des Kommunikationstons",
+            "Integration mit Buchungssystem"
+          ]
+        },
+        "idealFor": [
+          {
+            "type": "Restaurants & Cafés",
+            "description": "Automatische Antworten zu Speisekarte, Öffnungszeiten, Reservierungen und Standort."
+          },
+          {
+            "type": "Schönheitssalons",
+            "description": "Informationen zu Dienstleistungen, Preisen und Verfügbarkeit — kein Warten auf einen Anruf."
+          },
+          {
+            "type": "Kliniken & Praxen",
+            "description": "Antworten zu Öffnungszeiten, Leistungen und Terminbuchung — rund um die Uhr."
+          }
+        ],
+        "process": {
+          "steps": [
+            {
+              "title": "Erstberatung",
+              "description": "Wir analysieren Ihr Unternehmen, häufige Kundenfragen und den Kommunikationston."
+            },
+            {
+              "title": "KI-Konfiguration",
+              "description": "Wir programmieren den Assistenten mit Ihren Geschäftsinformationen und passenden Antworten."
+            },
+            {
+              "title": "Plattform-Integration",
+              "description": "Wir verbinden den Assistenten mit Ihrem Instagram, Messenger und Ihrer Website."
+            },
+            {
+              "title": "Test & Start",
+              "description": "Wir testen reale Gespräche und starten den Assistenten live."
+            },
+            {
+              "title": "Überwachung & Optimierung",
+              "description": "Wir überwachen die Leistung und verbessern die Antworten kontinuierlich."
+            }
+          ]
+        },
+        "cta": {
+          "title": "Bereit für Ihren KI-Assistenten?",
+          "subtitle": "Lassen Sie uns Ihre Kundenkommunikation rund um die Uhr automatisieren",
+          "primary": "KI aktivieren",
+          "secondary": "Mehr erfahren"
+        }
+      },
+      "ai-bookings": {
+        "hero": {
+          "title": "Automatische KI-Terminbuchung",
+          "subtitle": "KI findet verfügbare Zeitfenster und bucht Termine direkt in Ihrem Geschäftskalender — ohne manuellen Aufwand",
+          "cta": "KI-Buchung aktivieren"
+        },
+        "problem": {
+          "title": "Manuelle Buchungen verschwenden Zeit und verlieren Kunden",
+          "description": "Verpasste Anrufe, unbeantwortete Nachrichten und Terminverwechslungen — ein manuelles Buchungssystem kostet Sie täglich Kunden.",
+          "painPoints": [
+            "Verpasste Anrufe während der Geschäftszeiten",
+            "Zeitaufwand für manuelle Terminprüfung",
+            "Verwirrung durch Doppelbuchungen",
+            "Kunden, die nicht warten und woanders hingehen"
+          ]
+        },
+        "solution": {
+          "title": "Ein Buchungssystem, das von selbst arbeitet",
+          "description": "Unsere KI prüft Ihren Kalender, findet freie Termine und bucht den Termin automatisch — der Kunde erhält sofort eine Bestätigung.",
+          "differentiators": [
+            "Automatische Buchung direkt in Ihrem Kalender",
+            "Sofortige Bestätigung für den Kunden",
+            "Vermeidung von Doppelbuchungen",
+            "Funktioniert rund um die Uhr ohne manuellen Eingriff"
+          ]
+        },
+        "benefits": [
+          {
+            "icon": "Calendar",
+            "title": "Sofortige Buchung",
+            "description": "Kunden buchen sofort, ohne auf eine Antwort des Personals zu warten."
+          },
+          {
+            "icon": "Clock",
+            "title": "Zeitersparnis",
+            "description": "Eliminiert die Notwendigkeit von Telefonaten und Nachrichten zur Terminplanung."
+          },
+          {
+            "icon": "Shield",
+            "title": "Keine Überschneidungen",
+            "description": "KI prüft Termine und verhindert Doppelbuchungen."
+          },
+          {
+            "icon": "Bell",
+            "title": "Automatische Benachrichtigungen",
+            "description": "Erhalten Sie bei jeder neuen Buchung sofort eine Benachrichtigung."
+          },
+          {
+            "icon": "RefreshCw",
+            "title": "Automatische Erinnerungen",
+            "description": "Kunden erhalten Erinnerungen vor ihrem Termin, um Nichterscheinen zu reduzieren."
+          },
+          {
+            "icon": "BarChart",
+            "title": "Buchungsstatistiken",
+            "description": "Berichte über Buchungsvolumen, beliebte Zeitfenster und Trends."
+          }
+        ],
+        "features": {
+          "included": [
+            "Geschäftskalender-Integration",
+            "Automatische Terminbuchung",
+            "Sofortige Kundenbestätigung",
+            "Doppelbuchungs-Vermeidung",
+            "Benachrichtigungen für Inhaber",
+            "Automatische Terminerinnerungen"
+          ],
+          "additional": [
+            "Zahlungssystem-Integration",
+            "Monatliche Leistungsberichte",
+            "Verwaltung mehrerer Standorte",
+            "Konfiguration individueller Arbeitszeiten"
+          ]
+        },
+        "idealFor": [
+          {
+            "type": "Zahnarztpraxen",
+            "description": "Automatische Buchungen für Kontrollen, Reinigungen und Behandlungen — ohne Telefonate."
+          },
+          {
+            "type": "Schönheitssalons",
+            "description": "Kunden wählen ihren bevorzugten Service und Zeitpunkt direkt über KI."
+          },
+          {
+            "type": "Fitnessstudios & Physiotherapie",
+            "description": "Buchungen für Trainingseinheiten, Physiotherapie oder Beratungen — rund um die Uhr."
+          }
+        ],
+        "process": {
+          "steps": [
+            {
+              "title": "Terminplan-Analyse",
+              "description": "Wir analysieren Ihre Terminstruktur, Dienstleistungen und Termindauer."
+            },
+            {
+              "title": "Kalender-Integration",
+              "description": "Wir verbinden die KI mit Ihrem Geschäftskalender für Echtzeit-Synchronisation."
+            },
+            {
+              "title": "Regel-Konfiguration",
+              "description": "Wir richten Regeln ein — Arbeitszeiten, Pausen, Termindauer, Intervalle."
+            },
+            {
+              "title": "Test & Start",
+              "description": "Wir testen reale Buchungen und starten das System live."
+            },
+            {
+              "title": "Laufende Überwachung",
+              "description": "Wir überwachen die Leistung und optimieren den Buchungsprozess."
+            }
+          ]
+        },
+        "cta": {
+          "title": "Bereit für automatische Buchungen?",
+          "subtitle": "Lassen Sie uns Telefonanrufe und Terminverwirrung beseitigen",
+          "primary": "Buchung aktivieren",
+          "secondary": "Mehr erfahren"
+        }
+      },
+      "ai-lead-followup": {
+        "hero": {
+          "title": "Sofortige Lead-Nachverfolgung von Werbeanzeigen",
+          "subtitle": "KI antwortet automatisch, wenn jemand Ihr Werbeformular auf Facebook oder Instagram ausfüllt",
+          "cta": "KI-Nachverfolgung aktivieren"
+        },
+        "problem": {
+          "title": "Werbe-Leads gehen ohne Nachverfolgung verloren",
+          "description": "Jemand füllt Ihr Werbeformular aus — aber niemand kontaktiert ihn sofort. Je länger die Antwortverzögerung, desto geringer die Verkaufschance.",
+          "painPoints": [
+            "Leads, die Formulare ausfüllen, aber nie kontaktiert werden",
+            "Lange Verzögerungen zwischen Formularversand und Erstkontakt",
+            "Kundendaten, die verloren gehen oder vergessen werden",
+            "Werbebudget ohne echte Ergebnisse ausgegeben"
+          ]
+        },
+        "solution": {
+          "title": "Automatische Nachverfolgung innerhalb von Sekunden",
+          "description": "Wenn jemand Ihr Werbeformular ausfüllt, antwortet unsere KI sofort — speichert die Daten, benachrichtigt Sie und hält den Lead aktiv.",
+          "differentiators": [
+            "Automatische Antwort innerhalb von Sekunden",
+            "Daten jedes Leads automatisch gespeichert",
+            "Sofortige Benachrichtigung an den Inhaber",
+            "Erhöhte Konversionsrate von Werbeanzeigen"
+          ]
+        },
+        "benefits": [
+          {
+            "icon": "Zap",
+            "title": "Antwort innerhalb von Sekunden",
+            "description": "KI kontaktiert den Lead sofort nach dem Absenden des Formulars — keine Verzögerung."
+          },
+          {
+            "icon": "Database",
+            "title": "Automatische Speicherung",
+            "description": "Jeder Lead wird automatisch gespeichert — kein Kunde geht verloren."
+          },
+          {
+            "icon": "Bell",
+            "title": "Inhaber-Benachrichtigung",
+            "description": "Erhalten Sie sofort eine Benachrichtigung, wenn jemand Ihr Werbeformular ausfüllt."
+          },
+          {
+            "icon": "TrendingUp",
+            "title": "Erhöhte Konversionen",
+            "description": "Schnelle Nachverfolgung erhöht die Konversionschance um bis zu 3x."
+          },
+          {
+            "icon": "PieChart",
+            "title": "Detaillierte Berichte",
+            "description": "Sehen Sie, wie viele Leads aus Ihren Anzeigen kommen und wie viele konvertieren."
+          },
+          {
+            "icon": "Target",
+            "title": "Höherer ROI",
+            "description": "Maximieren Sie Ihre Werberendite, indem Sie keinen einzigen Lead verlieren."
+          }
+        ],
+        "features": {
+          "included": [
+            "Facebook Lead Ads Integration",
+            "Instagram Lead Ads Integration",
+            "Sofortige automatisierte Antwort",
+            "Speicherung von Kundendaten",
+            "Echtzeit-Benachrichtigungen an Inhaber",
+            "Lead-Management-Dashboard"
+          ],
+          "additional": [
+            "Integration mit bestehendem CRM",
+            "Monatliche Leistungsberichte",
+            "Automatische E-Mail-Nachverfolgung",
+            "Lead-Segmentierung nach Werbekampagne"
+          ]
+        },
+        "idealFor": [
+          {
+            "type": "Aktuelle Werbekunden",
+            "description": "Unternehmen, die bereits Anzeigen mit WebLaunch schalten und ihre Ergebnisse maximieren möchten."
+          },
+          {
+            "type": "Unternehmen mit hohem Lead-Volumen",
+            "description": "Firmen, die viele Leads aus Anzeigen erhalten und diese nicht manuell nachverfolgen können."
+          },
+          {
+            "type": "Professionelle Dienstleister",
+            "description": "Kliniken, Studios, Agenturen und Unternehmen, die jeden Lead sofort beantworten möchten."
+          }
+        ],
+        "process": {
+          "steps": [
+            {
+              "title": "Anzeigen-Verbindung",
+              "description": "Wir verbinden die KI mit Ihren aktuellen Kampagnen auf Facebook und Instagram."
+            },
+            {
+              "title": "Nachricht-Konfiguration",
+              "description": "Wir erstellen die automatischen Nachrichten, die beim Ausfüllen Ihres Formulars gesendet werden."
+            },
+            {
+              "title": "Speicher-Integration",
+              "description": "Wir konfigurieren die automatische Speicherung jedes Leads in Ihrem System."
+            },
+            {
+              "title": "Test & Start",
+              "description": "Wir testen den gesamten Ablauf und starten die automatische Nachverfolgung."
+            },
+            {
+              "title": "Überwachung & Berichterstattung",
+              "description": "Wir überwachen die Leistung und liefern Berichte über die Nachverfolgungsergebnisse."
+            }
+          ]
+        },
+        "cta": {
+          "title": "Bereit, keinen Lead mehr zu verlieren?",
+          "subtitle": "Lassen Sie uns sicherstellen, dass jeder Werbe-Lead sofort eine Antwort erhält",
+          "primary": "Nachverfolgung aktivieren",
+          "secondary": "Mehr erfahren"
+        }
       }
     },
     "common": {
@@ -2216,7 +2599,10 @@
         "email": "Business E-Mail Setup",
         "lead-forms": "Lead-Generierungsformulare",
         "maintenance": "Website-Wartung",
-        "landing-pages": "Landingpages"
+        "landing-pages": "Landingpages",
+        "ai-assistant": "KI-Assistent",
+        "ai-bookings": "KI-Buchungen",
+        "ai-lead-followup": "KI-Lead-Nachverfolgung"
       },
       "languages": {
         "albanian": "Albanisch",

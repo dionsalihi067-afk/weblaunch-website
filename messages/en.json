@@ -110,6 +110,18 @@
         "landing-pages": {
           "title": "Landing Pages",
           "description": "High-converting pages designed specifically for marketing campaigns."
+        },
+        "ai-assistant": {
+          "title": "AI Assistant",
+          "description": "24/7 automated responses on Instagram, Messenger & your website for customer inquiries."
+        },
+        "ai-bookings": {
+          "title": "AI Bookings",
+          "description": "Automatic appointment booking directly in your business calendar powered by AI."
+        },
+        "ai-lead-followup": {
+          "title": "AI Lead Follow-up",
+          "description": "Instant automated follow-up for every lead from your Facebook & Instagram ads."
         }
       }
     },
@@ -234,6 +246,18 @@
       "landing-pages": {
         "title": "High-Converting Landing Pages | WEB LAUNCH",
         "description": "Boost campaign conversions with professional landing pages. Optimized design focused on turning visitors into customers."
+      },
+      "ai-assistant": {
+        "title": "AI Assistant for Instagram, Messenger & Website | WEB LAUNCH",
+        "description": "24/7 AI-powered customer assistant that answers questions, captures leads and notifies you — on Instagram, Messenger and your website."
+      },
+      "ai-bookings": {
+        "title": "Automatic AI Appointment Booking | WEB LAUNCH",
+        "description": "AI finds available time slots and books appointments directly in your calendar. No phone calls, no waiting — 24/7 automatic bookings."
+      },
+      "ai-lead-followup": {
+        "title": "Instant AI Lead Follow-up from Ads | WEB LAUNCH",
+        "description": "Automatically respond to every Facebook and Instagram ad lead within seconds. Save leads, notify your team and maximize ad ROI."
       }
     },
     "detail": {
@@ -2062,6 +2086,365 @@
             "ideal": "Established brands that need premium results"
           }
         }
+      },
+      "ai-assistant": {
+        "hero": {
+          "title": "AI Assistant for Instagram, Messenger & Website",
+          "subtitle": "24/7 automated responses for your customers — business info, hours, menu, location and more",
+          "cta": "Activate AI Assistant"
+        },
+        "problem": {
+          "title": "Customers Expect Instant Responses",
+          "description": "Every unanswered message is a lost customer. Businesses lose opportunities because they can't respond 24/7 on Instagram, Messenger and their website.",
+          "painPoints": [
+            "Unanswered messages during nights and weekends",
+            "Customers leaving for competitors when they don't get a reply",
+            "Time wasted answering the same questions every day",
+            "Lost opportunities due to response delays"
+          ]
+        },
+        "solution": {
+          "title": "Your AI Assistant That Works 24/7",
+          "description": "Our AI assistant responds instantly on Instagram, Messenger and your website — provides business information, captures customer details and notifies you.",
+          "differentiators": [
+            "Instant responses on every platform",
+            "Automatically captures customer name and contact",
+            "Notifies you of every new conversation",
+            "Hands off to staff when human interaction is needed"
+          ]
+        },
+        "benefits": [
+          {
+            "icon": "Clock",
+            "title": "24/7 Availability",
+            "description": "The AI assistant responds at any hour — nights, weekends and holidays included."
+          },
+          {
+            "icon": "MessageSquare",
+            "title": "Instant Responses",
+            "description": "Customers get answers within seconds, not hours or days."
+          },
+          {
+            "icon": "UserPlus",
+            "title": "Automatic Lead Capture",
+            "description": "Every interested customer is automatically registered with name and contact info."
+          },
+          {
+            "icon": "Bell",
+            "title": "Instant Notifications",
+            "description": "Get notified of every new conversation directly on your phone."
+          },
+          {
+            "icon": "ArrowLeftRight",
+            "title": "Staff Handoff",
+            "description": "When a customer needs something specific, the AI seamlessly hands off to your team."
+          },
+          {
+            "icon": "Globe",
+            "title": "Multi-Platform",
+            "description": "Works simultaneously on Instagram, Messenger and your website."
+          }
+        ],
+        "features": {
+          "included": [
+            "AI assistant setup and configuration",
+            "Instagram Direct integration",
+            "Facebook Messenger integration",
+            "Website chat widget",
+            "Automated FAQ responses",
+            "Customer name and contact capture",
+            "Owner notifications for new conversations",
+            "Conversation handoff to staff"
+          ],
+          "additional": [
+            "Multi-language responses",
+            "Monthly performance reports",
+            "Communication tone customization",
+            "Integration with booking system"
+          ]
+        },
+        "idealFor": [
+          {
+            "type": "Restaurants & Cafes",
+            "description": "Automatic responses about menu, hours, reservations and location — customers get instant answers."
+          },
+          {
+            "type": "Beauty Salons",
+            "description": "Information about services, prices and availability — no waiting for a phone call."
+          },
+          {
+            "type": "Clinics & Offices",
+            "description": "Answers about hours, services and booking procedures — 24 hours a day."
+          }
+        ],
+        "process": {
+          "steps": [
+            {
+              "title": "Initial Consultation",
+              "description": "We understand your business, common customer questions and communication tone."
+            },
+            {
+              "title": "AI Configuration",
+              "description": "We program the assistant with your business information and appropriate responses."
+            },
+            {
+              "title": "Platform Integration",
+              "description": "We connect the assistant to your Instagram, Messenger and website."
+            },
+            {
+              "title": "Testing & Launch",
+              "description": "We test real conversations and launch the assistant live."
+            },
+            {
+              "title": "Monitoring & Optimization",
+              "description": "We monitor performance and continuously improve responses."
+            }
+          ]
+        },
+        "cta": {
+          "title": "Ready for Your AI Assistant?",
+          "subtitle": "Let's automate your customer communication 24/7",
+          "primary": "Activate AI",
+          "secondary": "Learn More"
+        }
+      },
+      "ai-bookings": {
+        "hero": {
+          "title": "Automatic AI Bookings",
+          "subtitle": "AI finds available time slots and books appointments directly in your business calendar — no manual work needed",
+          "cta": "Activate AI Bookings"
+        },
+        "problem": {
+          "title": "Manual Bookings Waste Time and Lose Customers",
+          "description": "Missed phone calls, unanswered messages and scheduling mix-ups — a manual booking system costs you customers every day.",
+          "painPoints": [
+            "Missed calls during business hours",
+            "Time spent manually checking schedules",
+            "Double-booking confusion",
+            "Customers who don't wait and go elsewhere"
+          ]
+        },
+        "solution": {
+          "title": "A Booking System That Works On Its Own",
+          "description": "Our AI checks your calendar, finds available slots and books the appointment automatically — the customer is confirmed instantly.",
+          "differentiators": [
+            "Automatic booking directly in your calendar",
+            "Instant confirmation for the customer",
+            "Prevention of double bookings",
+            "Works 24/7 with no manual intervention"
+          ]
+        },
+        "benefits": [
+          {
+            "icon": "Calendar",
+            "title": "Instant Booking",
+            "description": "Customers book instantly without waiting for a staff response."
+          },
+          {
+            "icon": "Clock",
+            "title": "Time Savings",
+            "description": "Eliminates the need for phone calls and messages about scheduling."
+          },
+          {
+            "icon": "Shield",
+            "title": "Zero Overlap",
+            "description": "AI checks schedules and prevents double bookings."
+          },
+          {
+            "icon": "Bell",
+            "title": "Automatic Notifications",
+            "description": "Get notified of every new booking instantly on your phone."
+          },
+          {
+            "icon": "RefreshCw",
+            "title": "Automatic Reminders",
+            "description": "Customers receive reminders before their appointment to reduce no-shows."
+          },
+          {
+            "icon": "BarChart",
+            "title": "Booking Statistics",
+            "description": "Reports on booking volume, popular time slots and trends."
+          }
+        ],
+        "features": {
+          "included": [
+            "Business calendar integration",
+            "Automatic appointment booking",
+            "Instant customer confirmation",
+            "Double-booking prevention",
+            "Owner notifications",
+            "Automatic appointment reminders"
+          ],
+          "additional": [
+            "Payment system integration",
+            "Monthly performance reports",
+            "Multi-location management",
+            "Custom working hours configuration"
+          ]
+        },
+        "idealFor": [
+          {
+            "type": "Dental Clinics",
+            "description": "Automatic bookings for check-ups, cleanings and treatments — no phone calls needed."
+          },
+          {
+            "type": "Beauty Salons",
+            "description": "Customers choose their preferred service and time slot directly through AI."
+          },
+          {
+            "type": "Gyms & Physiotherapy",
+            "description": "Bookings for training sessions, physiotherapy or consultations — 24/7."
+          }
+        ],
+        "process": {
+          "steps": [
+            {
+              "title": "Schedule Analysis",
+              "description": "We understand your schedule structure, services and appointment durations."
+            },
+            {
+              "title": "Calendar Integration",
+              "description": "We connect the AI with your business calendar for real-time synchronization."
+            },
+            {
+              "title": "Rules Configuration",
+              "description": "We set up rules — working hours, breaks, appointment durations, intervals."
+            },
+            {
+              "title": "Testing & Launch",
+              "description": "We test real bookings and launch the system live."
+            },
+            {
+              "title": "Ongoing Monitoring",
+              "description": "We monitor performance and optimize the booking process."
+            }
+          ]
+        },
+        "cta": {
+          "title": "Ready for Automatic Bookings?",
+          "subtitle": "Let's eliminate phone calls and scheduling confusion",
+          "primary": "Activate Bookings",
+          "secondary": "Learn More"
+        }
+      },
+      "ai-lead-followup": {
+        "hero": {
+          "title": "Instant Lead Follow-up from Ads",
+          "subtitle": "AI automatically responds when someone fills out your ad form on Facebook or Instagram",
+          "cta": "Activate AI Follow-up"
+        },
+        "problem": {
+          "title": "Ad Leads Are Lost Without Follow-up",
+          "description": "Someone fills out your ad form — but nobody contacts them right away. The longer the response delay, the lower the chance of a sale.",
+          "painPoints": [
+            "Leads who fill out forms but are never contacted",
+            "Long delays between form submission and first contact",
+            "Customer data getting lost or forgotten",
+            "Ad budget spent without real results"
+          ]
+        },
+        "solution": {
+          "title": "Automatic Follow-up Within Seconds",
+          "description": "When someone fills out your ad form, our AI responds instantly — saves their data, notifies you and keeps the lead engaged.",
+          "differentiators": [
+            "Automatic response within seconds",
+            "Every lead's data saved automatically",
+            "Instant notification to the owner",
+            "Increased conversion rate from ads"
+          ]
+        },
+        "benefits": [
+          {
+            "icon": "Zap",
+            "title": "Response Within Seconds",
+            "description": "AI contacts the lead immediately after form submission — no delay."
+          },
+          {
+            "icon": "Database",
+            "title": "Automatic Storage",
+            "description": "Every lead is saved automatically — no customer is ever lost."
+          },
+          {
+            "icon": "Bell",
+            "title": "Owner Notification",
+            "description": "Get notified instantly when someone fills out your ad form."
+          },
+          {
+            "icon": "TrendingUp",
+            "title": "Increased Conversions",
+            "description": "Fast follow-up increases the chance of conversion by up to 3x."
+          },
+          {
+            "icon": "PieChart",
+            "title": "Detailed Reports",
+            "description": "See how many leads come from your ads and how many convert."
+          },
+          {
+            "icon": "Target",
+            "title": "Higher ROI",
+            "description": "Maximize your ad investment return by never losing a single lead."
+          }
+        ],
+        "features": {
+          "included": [
+            "Facebook Lead Ads integration",
+            "Instagram Lead Ads integration",
+            "Instant automated response",
+            "Customer data storage",
+            "Real-time owner notifications",
+            "Lead management dashboard"
+          ],
+          "additional": [
+            "Existing CRM integration",
+            "Monthly performance reports",
+            "Automatic email follow-up",
+            "Lead segmentation by ad campaign"
+          ]
+        },
+        "idealFor": [
+          {
+            "type": "Current Ads Clients",
+            "description": "Businesses already running ads with WebLaunch who want to maximize their results."
+          },
+          {
+            "type": "High-Volume Lead Businesses",
+            "description": "Companies receiving many leads from ads who can't follow up manually."
+          },
+          {
+            "type": "Professional Services",
+            "description": "Clinics, studios, agencies and businesses that want every lead responded to instantly."
+          }
+        ],
+        "process": {
+          "steps": [
+            {
+              "title": "Ad Connection",
+              "description": "We connect the AI with your current campaigns on Facebook and Instagram."
+            },
+            {
+              "title": "Message Configuration",
+              "description": "We create the automatic messages sent when someone fills out your form."
+            },
+            {
+              "title": "Storage Integration",
+              "description": "We configure automatic storage of every lead in your system."
+            },
+            {
+              "title": "Testing & Launch",
+              "description": "We test the full flow and launch automatic follow-up."
+            },
+            {
+              "title": "Monitoring & Reporting",
+              "description": "We monitor performance and provide reports on follow-up results."
+            }
+          ]
+        },
+        "cta": {
+          "title": "Ready to Never Lose a Lead?",
+          "subtitle": "Let's make sure every ad lead gets an instant response",
+          "primary": "Activate Follow-up",
+          "secondary": "Learn More"
+        }
       }
     }
   },
@@ -2109,7 +2492,10 @@
         "email": "Business Email Setup",
         "lead-forms": "Lead Generation Forms",
         "maintenance": "Website Maintenance",
-        "landing-pages": "Landing Pages"
+        "landing-pages": "Landing Pages",
+        "ai-assistant": "AI Assistant",
+        "ai-bookings": "AI Bookings",
+        "ai-lead-followup": "AI Lead Follow-up"
       },
       "languages": {
         "albanian": "Albanian",

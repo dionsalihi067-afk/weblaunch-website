@@ -110,6 +110,18 @@
         "landing-pages": {
           "title": "Páginas de Aterrizaje",
           "description": "Páginas de alta conversión diseñadas específicamente para campañas de marketing."
+        },
+        "ai-assistant": {
+          "title": "Asistente IA",
+          "description": "Respuestas automáticas 24/7 en Instagram, Messenger y tu sitio web para consultas de clientes."
+        },
+        "ai-bookings": {
+          "title": "Reservas con IA",
+          "description": "Reserva automática de citas directamente en el calendario de tu negocio con inteligencia artificial."
+        },
+        "ai-lead-followup": {
+          "title": "Seguimiento IA de Leads",
+          "description": "Seguimiento automático e instantáneo de cada lead de tus anuncios en Facebook e Instagram."
         }
       }
     },
@@ -221,6 +233,18 @@
       "landing-pages": {
         "title": "Landing Pages Alta Conversión | WEB LAUNCH",
         "description": "Aumenta rendimiento campañas con landing pages profesionalmente diseñadas enfocadas en convertir visitantes en clientes."
+      },
+      "ai-assistant": {
+        "title": "Asistente IA para Instagram, Messenger y Web | WEB LAUNCH",
+        "description": "Asistente de clientes con IA 24/7 que responde preguntas, captura leads y te notifica — en Instagram, Messenger y tu sitio web."
+      },
+      "ai-bookings": {
+        "title": "Reservas Automáticas con IA | WEB LAUNCH",
+        "description": "La IA encuentra horarios disponibles y reserva citas directamente en tu calendario. Sin llamadas, sin esperas — reservas automáticas 24/7."
+      },
+      "ai-lead-followup": {
+        "title": "Seguimiento Instantáneo de Leads con IA | WEB LAUNCH",
+        "description": "Responde automáticamente a cada lead de tus anuncios en Facebook e Instagram en segundos. Guarda leads, notifica a tu equipo y maximiza el ROI."
       }
     },
     "detail": {
@@ -2049,6 +2073,365 @@
             "ideal": "Marcas consolidadas que buscan resultados premium"
           }
         }
+      },
+      "ai-assistant": {
+        "hero": {
+          "title": "Asistente de IA para Instagram, Messenger y Sitio Web",
+          "subtitle": "Respuestas automáticas 24/7 para tus clientes — información del negocio, horarios, menú, ubicación y más",
+          "cta": "Activar Asistente de IA"
+        },
+        "problem": {
+          "title": "Los Clientes Esperan Respuestas Inmediatas",
+          "description": "Cada mensaje sin responder es un cliente perdido. Los negocios pierden oportunidades porque no pueden responder 24/7 en Instagram, Messenger y su sitio web.",
+          "painPoints": [
+            "Mensajes sin responder durante noches y fines de semana",
+            "Clientes que se van a la competencia por falta de respuesta",
+            "Tiempo perdido respondiendo las mismas preguntas cada día",
+            "Oportunidades perdidas por retrasos en las respuestas"
+          ]
+        },
+        "solution": {
+          "title": "Tu Asistente de IA que Trabaja 24/7",
+          "description": "Nuestro asistente de IA responde instantáneamente en Instagram, Messenger y tu sitio web — proporciona información del negocio, recopila datos de clientes y te notifica.",
+          "differentiators": [
+            "Respuestas instantáneas en todas las plataformas",
+            "Recopilación automática de nombre y contacto del cliente",
+            "Notificación por cada nueva conversación",
+            "Transferencia al personal cuando se necesita intervención humana"
+          ]
+        },
+        "benefits": [
+          {
+            "icon": "Clock",
+            "title": "Disponibilidad 24/7",
+            "description": "El asistente de IA responde a cualquier hora — noches, fines de semana y festivos incluidos."
+          },
+          {
+            "icon": "MessageSquare",
+            "title": "Respuestas Instantáneas",
+            "description": "Los clientes reciben respuesta en segundos, no en horas o días."
+          },
+          {
+            "icon": "UserPlus",
+            "title": "Captura Automática de Leads",
+            "description": "Cada cliente interesado se registra automáticamente con nombre e información de contacto."
+          },
+          {
+            "icon": "Bell",
+            "title": "Notificaciones Instantáneas",
+            "description": "Recibe una notificación en tu teléfono por cada nueva conversación."
+          },
+          {
+            "icon": "ArrowLeftRight",
+            "title": "Transferencia al Personal",
+            "description": "Cuando el cliente tiene una necesidad especial, la IA transfiere la conversación a tu equipo."
+          },
+          {
+            "icon": "Globe",
+            "title": "Multiplataforma",
+            "description": "Funciona simultáneamente en Instagram, Messenger y tu sitio web."
+          }
+        ],
+        "features": {
+          "included": [
+            "Configuración del asistente de IA",
+            "Integración con Instagram Direct",
+            "Integración con Facebook Messenger",
+            "Widget de chat para sitio web",
+            "Respuestas automáticas a preguntas frecuentes",
+            "Recopilación de nombre y contacto del cliente",
+            "Notificaciones de nuevas conversaciones",
+            "Transferencia de conversaciones al personal"
+          ],
+          "additional": [
+            "Respuestas multilingües",
+            "Informes mensuales de rendimiento",
+            "Personalización del tono de comunicación",
+            "Integración con sistema de reservas"
+          ]
+        },
+        "idealFor": [
+          {
+            "type": "Restaurantes y Cafeterías",
+            "description": "Respuestas automáticas sobre menú, horarios, reservas y ubicación."
+          },
+          {
+            "type": "Salones de Belleza",
+            "description": "Información sobre servicios, precios y disponibilidad — sin esperas telefónicas."
+          },
+          {
+            "type": "Clínicas y Consultorios",
+            "description": "Respuestas sobre horarios, servicios y citas — las 24 horas del día."
+          }
+        ],
+        "process": {
+          "steps": [
+            {
+              "title": "Consulta Inicial",
+              "description": "Analizamos tu negocio, preguntas frecuentes y tono de comunicación."
+            },
+            {
+              "title": "Configuración de la IA",
+              "description": "Programamos el asistente con la información de tu negocio y respuestas apropiadas."
+            },
+            {
+              "title": "Integración de Plataformas",
+              "description": "Conectamos el asistente a Instagram, Messenger y tu sitio web."
+            },
+            {
+              "title": "Pruebas y Lanzamiento",
+              "description": "Probamos conversaciones reales y lanzamos el asistente en vivo."
+            },
+            {
+              "title": "Monitoreo y Optimización",
+              "description": "Monitoreamos el rendimiento y mejoramos continuamente las respuestas."
+            }
+          ]
+        },
+        "cta": {
+          "title": "¿Listo para tu Asistente de IA?",
+          "subtitle": "Automaticemos tu comunicación con clientes las 24 horas",
+          "primary": "Activar IA",
+          "secondary": "Más Información"
+        }
+      },
+      "ai-bookings": {
+        "hero": {
+          "title": "Sistema Automático de Reservas con IA",
+          "subtitle": "La IA encuentra horarios disponibles y reserva citas directamente en el calendario de tu negocio — sin intervención manual",
+          "cta": "Activar Reservas con IA"
+        },
+        "problem": {
+          "title": "Las Reservas Manuales Pierden Tiempo y Clientes",
+          "description": "Llamadas perdidas, mensajes sin responder y confusión de horarios — el sistema manual de reservas te hace perder clientes cada día.",
+          "painPoints": [
+            "Llamadas perdidas durante el horario laboral",
+            "Tiempo invertido en revisar agendas manualmente",
+            "Confusión por reservas duplicadas",
+            "Clientes que no esperan y se van a otro lugar"
+          ]
+        },
+        "solution": {
+          "title": "Un Sistema de Reservas que Funciona Solo",
+          "description": "Nuestra IA revisa tu calendario, encuentra espacios disponibles y registra la cita automáticamente — el cliente recibe confirmación al instante.",
+          "differentiators": [
+            "Reserva automática directamente en tu calendario",
+            "Confirmación instantánea para el cliente",
+            "Prevención de reservas duplicadas",
+            "Funciona 24/7 sin intervención manual"
+          ]
+        },
+        "benefits": [
+          {
+            "icon": "Calendar",
+            "title": "Reservas Instantáneas",
+            "description": "Los clientes reservan cita al instante sin esperar respuesta del personal."
+          },
+          {
+            "icon": "Clock",
+            "title": "Ahorro de Tiempo",
+            "description": "Elimina la necesidad de llamadas telefónicas y mensajes para programar citas."
+          },
+          {
+            "icon": "Shield",
+            "title": "Cero Conflictos",
+            "description": "La IA verifica las agendas y previene reservas duplicadas."
+          },
+          {
+            "icon": "Bell",
+            "title": "Notificaciones Automáticas",
+            "description": "Recibe una notificación instantánea en tu teléfono por cada nueva reserva."
+          },
+          {
+            "icon": "RefreshCw",
+            "title": "Recordatorios Automáticos",
+            "description": "Los clientes reciben recordatorios antes de su cita, reduciendo las ausencias."
+          },
+          {
+            "icon": "BarChart",
+            "title": "Estadísticas de Reservas",
+            "description": "Informes sobre volumen de citas, horarios populares y tendencias."
+          }
+        ],
+        "features": {
+          "included": [
+            "Integración con calendario del negocio",
+            "Creación automática de citas",
+            "Confirmación instantánea al cliente",
+            "Prevención de reservas duplicadas",
+            "Notificaciones al propietario",
+            "Recordatorios automáticos de citas"
+          ],
+          "additional": [
+            "Integración con sistema de pagos",
+            "Informes mensuales de rendimiento",
+            "Gestión de múltiples sucursales",
+            "Configuración de horarios personalizados"
+          ]
+        },
+        "idealFor": [
+          {
+            "type": "Clínicas Dentales",
+            "description": "Reservas automáticas para revisiones, limpiezas y tratamientos — sin llamadas telefónicas."
+          },
+          {
+            "type": "Salones de Belleza",
+            "description": "Los clientes eligen su servicio y horario preferido directamente a través de la IA."
+          },
+          {
+            "type": "Gimnasios y Fisioterapia",
+            "description": "Citas para entrenamientos, fisioterapia o consultas — las 24 horas."
+          }
+        ],
+        "process": {
+          "steps": [
+            {
+              "title": "Análisis de Agenda",
+              "description": "Analizamos la estructura de tu agenda, servicios y duración de citas."
+            },
+            {
+              "title": "Integración del Calendario",
+              "description": "Conectamos la IA a tu calendario de negocio para sincronización en tiempo real."
+            },
+            {
+              "title": "Configuración de Reglas",
+              "description": "Establecemos las reglas — horarios de trabajo, descansos, duración de citas, intervalos."
+            },
+            {
+              "title": "Pruebas y Lanzamiento",
+              "description": "Probamos reservas reales y lanzamos el sistema en vivo."
+            },
+            {
+              "title": "Monitoreo Continuo",
+              "description": "Monitoreamos el rendimiento y optimizamos el proceso de reservas."
+            }
+          ]
+        },
+        "cta": {
+          "title": "¿Listo para Reservas Automáticas?",
+          "subtitle": "Eliminemos las llamadas telefónicas y la confusión de horarios",
+          "primary": "Activar Reservas",
+          "secondary": "Más Información"
+        }
+      },
+      "ai-lead-followup": {
+        "hero": {
+          "title": "Seguimiento Inmediato de Leads desde Anuncios",
+          "subtitle": "Cuando alguien completa tu formulario de anuncio en Facebook o Instagram, la IA responde automáticamente",
+          "cta": "Activar Seguimiento con IA"
+        },
+        "problem": {
+          "title": "Los Leads de Anuncios se Pierden sin Seguimiento",
+          "description": "Alguien completa tu formulario de anuncio — pero nadie se comunica de inmediato. Cuanto mayor es el retraso en la respuesta, menor es la probabilidad de venta.",
+          "painPoints": [
+            "Leads que completan formularios pero nunca reciben contacto",
+            "Largos retrasos entre el envío del formulario y el primer contacto",
+            "Datos de clientes perdidos u olvidados",
+            "Presupuesto publicitario gastado sin resultados reales"
+          ]
+        },
+        "solution": {
+          "title": "Seguimiento Automático en Segundos",
+          "description": "Cuando alguien completa tu formulario de anuncio, nuestra IA responde al instante — guarda los datos, te notifica y mantiene la comunicación con el lead.",
+          "differentiators": [
+            "Respuesta automática en segundos",
+            "Datos de cada lead guardados automáticamente",
+            "Notificación instantánea al propietario del negocio",
+            "Mayor tasa de conversión de los anuncios"
+          ]
+        },
+        "benefits": [
+          {
+            "icon": "Zap",
+            "title": "Respuesta en Segundos",
+            "description": "La IA contacta al lead inmediatamente después del envío del formulario — sin demoras."
+          },
+          {
+            "icon": "Database",
+            "title": "Almacenamiento Automático",
+            "description": "Cada lead se guarda automáticamente — ningún cliente se pierde."
+          },
+          {
+            "icon": "Bell",
+            "title": "Notificación al Propietario",
+            "description": "Recibe una notificación instantánea cuando alguien completa tu formulario de anuncio."
+          },
+          {
+            "icon": "TrendingUp",
+            "title": "Más Conversiones",
+            "description": "El seguimiento rápido aumenta la probabilidad de conversión hasta 3 veces."
+          },
+          {
+            "icon": "PieChart",
+            "title": "Informes Detallados",
+            "description": "Ve cuántos leads llegan de tus anuncios y cuántos se convierten."
+          },
+          {
+            "icon": "Target",
+            "title": "Mayor ROI",
+            "description": "Maximiza el retorno de tu inversión publicitaria sin perder ningún lead."
+          }
+        ],
+        "features": {
+          "included": [
+            "Integración con Facebook Lead Ads",
+            "Integración con Instagram Lead Ads",
+            "Respuesta automática instantánea",
+            "Almacenamiento de datos del cliente",
+            "Notificaciones en tiempo real",
+            "Panel de gestión de leads"
+          ],
+          "additional": [
+            "Integración con CRM existente",
+            "Informes mensuales de rendimiento",
+            "Seguimiento automático por email",
+            "Segmentación de leads por campaña publicitaria"
+          ]
+        },
+        "idealFor": [
+          {
+            "type": "Clientes Actuales de Publicidad",
+            "description": "Negocios que ya hacen publicidad con WebLaunch y quieren maximizar sus resultados."
+          },
+          {
+            "type": "Negocios con Alto Volumen de Leads",
+            "description": "Empresas que reciben muchos leads de anuncios y no pueden hacer seguimiento manual."
+          },
+          {
+            "type": "Servicios Profesionales",
+            "description": "Clínicas, estudios, agencias y negocios que quieren responder instantáneamente a cada lead."
+          }
+        ],
+        "process": {
+          "steps": [
+            {
+              "title": "Conexión de Anuncios",
+              "description": "Conectamos la IA a tus campañas existentes en Facebook e Instagram."
+            },
+            {
+              "title": "Configuración de Mensajes",
+              "description": "Creamos los mensajes automáticos que se envían cuando se completa tu formulario."
+            },
+            {
+              "title": "Integración de Almacenamiento",
+              "description": "Configuramos el almacenamiento automático de cada lead en tu sistema."
+            },
+            {
+              "title": "Pruebas y Lanzamiento",
+              "description": "Probamos todo el flujo y lanzamos el seguimiento automático."
+            },
+            {
+              "title": "Monitoreo y Reportes",
+              "description": "Monitoreamos el rendimiento y proporcionamos informes sobre los resultados del seguimiento."
+            }
+          ]
+        },
+        "cta": {
+          "title": "¿Listo para No Perder Ningún Lead?",
+          "subtitle": "Aseguremos que cada lead de tus anuncios reciba respuesta inmediata",
+          "primary": "Activar Seguimiento",
+          "secondary": "Más Información"
+        }
       }
     },
     "common": {
@@ -2216,7 +2599,10 @@
         "email": "Configuración de correo empresarial",
         "lead-forms": "Formularios de generación de leads",
         "maintenance": "Mantenimiento de sitios web",
-        "landing-pages": "Páginas de destino"
+        "landing-pages": "Páginas de destino",
+        "ai-assistant": "Asistente IA",
+        "ai-bookings": "Reservas con IA",
+        "ai-lead-followup": "Seguimiento IA de Leads"
       },
       "languages": {
         "albanian": "Albanés",

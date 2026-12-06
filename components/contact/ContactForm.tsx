@@ -20,6 +20,9 @@ import {
   FileText,
   Settings,
   Rocket,
+  Bot,
+  CalendarCheck,
+  Zap,
 } from 'lucide-react';
 import ServiceQuestionnaire from './ServiceQuestionnaire';
 import SharedFieldsStep from './SharedFieldsStep';
@@ -63,6 +66,9 @@ const serviceIcons: Record<ServiceId, typeof Globe> = {
   'lead-forms': FileText,
   maintenance: Settings,
   'landing-pages': Rocket,
+  'ai-assistant': Bot,
+  'ai-bookings': CalendarCheck,
+  'ai-lead-followup': Zap,
 };
 
 type PersonalErrors = Record<

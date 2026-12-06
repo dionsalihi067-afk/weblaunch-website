@@ -43,7 +43,7 @@ export interface ServiceConfig {
   id: string;
   icon: string;
   color: string;
-  category: 'development' | 'marketing' | 'design' | 'support';
+  category: 'development' | 'marketing' | 'design' | 'support' | 'ai';
 }
 
 export interface ServiceHeroData {

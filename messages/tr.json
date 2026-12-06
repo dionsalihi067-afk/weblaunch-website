@@ -110,6 +110,18 @@
         "landing-pages": {
           "title": "Açılış Sayfaları",
           "description": "Pazarlama kampanyaları için özel olarak tasarlanmış yüksek dönüşümlü sayfalar."
+        },
+        "ai-assistant": {
+          "title": "Yapay Zeka Asistanı",
+          "description": "Instagram, Messenger ve web sitenizde müşteri sorularına 7/24 otomatik yanıtlar."
+        },
+        "ai-bookings": {
+          "title": "Yapay Zeka ile Randevu",
+          "description": "Yapay zeka ile işletme takviminize doğrudan otomatik randevu oluşturma."
+        },
+        "ai-lead-followup": {
+          "title": "Reklam Müşteri Takibi",
+          "description": "Facebook ve Instagram reklamlarından gelen her müşteri adayına anında otomatik yanıt."
         }
       }
     },
@@ -221,6 +233,18 @@
       "landing-pages": {
         "title": "Yüksek Dönüşüm Landing Sayfaları | WEB LAUNCH",
         "description": "Ziyaretçileri müşterilere dönüştürmeye odaklanan profesyonel tasarlanmış landing sayfalarıyla kampanya performansını artırın."
+      },
+      "ai-assistant": {
+        "title": "Instagram, Messenger ve Web Sitesi için Yapay Zeka Asistanı | WEB LAUNCH",
+        "description": "Soruları yanıtlayan, müşteri bilgilerini kaydeden ve sizi bilgilendiren 7/24 yapay zeka destekli müşteri asistanı."
+      },
+      "ai-bookings": {
+        "title": "Otomatik Yapay Zeka Randevu Sistemi | WEB LAUNCH",
+        "description": "Yapay zeka uygun saatleri bulur ve doğrudan takviminize randevu oluşturur. Telefon yok, bekleme yok — 7/24 otomatik randevu."
+      },
+      "ai-lead-followup": {
+        "title": "Reklamlardan Anında Müşteri Takibi | WEB LAUNCH",
+        "description": "Facebook ve Instagram reklam formlarını dolduran herkese saniyeler içinde otomatik yanıt verin. Müşterileri kaydedin ve reklam yatırım getirisini artırın."
       }
     },
     "detail": {
@@ -2049,6 +2073,365 @@
             "ideal": "Premium sonuç isteyen köklü markalar"
           }
         }
+      },
+      "ai-assistant": {
+        "hero": {
+          "title": "Instagram, Messenger ve Web Sitesi için Yapay Zeka Asistanı",
+          "subtitle": "Müşterileriniz için 7/24 otomatik yanıtlar — işletme bilgileri, çalışma saatleri, menü, konum ve daha fazlası",
+          "cta": "Yapay Zeka Asistanını Etkinleştir"
+        },
+        "problem": {
+          "title": "Müşteriler Anında Yanıt Bekliyor",
+          "description": "Cevaplanmayan her mesaj kaybedilen bir müşteridir. İşletmeler Instagram, Messenger ve web sitelerinde 7/24 yanıt veremedikleri için fırsatları kaçırıyor.",
+          "painPoints": [
+            "Gece ve hafta sonlarında cevaplanmayan mesajlar",
+            "Yanıt alamayan müşterilerin rakiplere gitmesi",
+            "Her gün aynı soruları yanıtlamak için harcanan zaman",
+            "Yanıt gecikmeleri nedeniyle kaçırılan fırsatlar"
+          ]
+        },
+        "solution": {
+          "title": "7/24 Çalışan Yapay Zeka Asistanınız",
+          "description": "Yapay zeka asistanımız Instagram, Messenger ve web sitenizde anında yanıt verir — işletme bilgilerini sunar, müşteri verilerini toplar ve sizi bilgilendirir.",
+          "differentiators": [
+            "Her platformda anında yanıtlar",
+            "Müşteri adı ve iletişim bilgilerini otomatik toplama",
+            "Her yeni sohbet için bildirim",
+            "İnsan etkileşimi gerektiğinde personele devir"
+          ]
+        },
+        "benefits": [
+          {
+            "icon": "Clock",
+            "title": "7/24 Erişilebilirlik",
+            "description": "Yapay zeka asistanı her saatte yanıt verir — geceler, hafta sonları ve tatiller dahil."
+          },
+          {
+            "icon": "MessageSquare",
+            "title": "Anında Yanıtlar",
+            "description": "Müşteriler saniyeler içinde yanıt alır, saatler veya günler değil."
+          },
+          {
+            "icon": "UserPlus",
+            "title": "Otomatik Lead Toplama",
+            "description": "İlgilenen her müşteri otomatik olarak ad ve iletişim bilgileriyle kaydedilir."
+          },
+          {
+            "icon": "Bell",
+            "title": "Anında Bildirimler",
+            "description": "Her yeni sohbet için doğrudan telefonunuza bildirim alın."
+          },
+          {
+            "icon": "ArrowLeftRight",
+            "title": "Personele Devir",
+            "description": "Müşterinin özel bir ihtiyacı olduğunda yapay zeka sorunsuzca ekibinize devreder."
+          },
+          {
+            "icon": "Globe",
+            "title": "Çoklu Platform",
+            "description": "Instagram, Messenger ve web sitenizde aynı anda çalışır."
+          }
+        ],
+        "features": {
+          "included": [
+            "Yapay zeka asistanı kurulumu ve yapılandırması",
+            "Instagram Direct entegrasyonu",
+            "Facebook Messenger entegrasyonu",
+            "Web sitesi sohbet widget'ı",
+            "Otomatik SSS yanıtları",
+            "Müşteri adı ve iletişim bilgisi toplama",
+            "Yeni sohbetler için bildirimler",
+            "Sohbetlerin personele devri"
+          ],
+          "additional": [
+            "Çok dilli yanıtlar",
+            "Aylık performans raporları",
+            "İletişim tonu özelleştirme",
+            "Rezervasyon sistemi entegrasyonu"
+          ]
+        },
+        "idealFor": [
+          {
+            "type": "Restoranlar ve Kafeler",
+            "description": "Menü, çalışma saatleri, rezervasyonlar ve konum hakkında otomatik yanıtlar."
+          },
+          {
+            "type": "Güzellik Salonları",
+            "description": "Hizmetler, fiyatlar ve müsaitlik hakkında bilgi — telefon beklemeden."
+          },
+          {
+            "type": "Klinikler ve Ofisler",
+            "description": "Çalışma saatleri, hizmetler ve randevu alma hakkında yanıtlar — günde 24 saat."
+          }
+        ],
+        "process": {
+          "steps": [
+            {
+              "title": "İlk Danışma",
+              "description": "İşletmenizi, sık sorulan soruları ve iletişim tonunu analiz ediyoruz."
+            },
+            {
+              "title": "Yapay Zeka Yapılandırması",
+              "description": "Asistanı işletme bilgileriniz ve uygun yanıtlarla programlıyoruz."
+            },
+            {
+              "title": "Platform Entegrasyonu",
+              "description": "Asistanı Instagram, Messenger ve web sitenize bağlıyoruz."
+            },
+            {
+              "title": "Test ve Başlatma",
+              "description": "Gerçek sohbetleri test ediyor ve asistanı canlı olarak başlatıyoruz."
+            },
+            {
+              "title": "İzleme ve Optimizasyon",
+              "description": "Performansı izliyor ve yanıtları sürekli iyileştiriyoruz."
+            }
+          ]
+        },
+        "cta": {
+          "title": "Yapay Zeka Asistanınıza Hazır mısınız?",
+          "subtitle": "Müşteri iletişiminizi 7/24 otomatikleştirelim",
+          "primary": "Yapay Zekayı Etkinleştir",
+          "secondary": "Daha Fazla Bilgi"
+        }
+      },
+      "ai-bookings": {
+        "hero": {
+          "title": "Otomatik Yapay Zeka Randevu Sistemi",
+          "subtitle": "Yapay zeka müsait zaman dilimlerini bulur ve randevuları doğrudan işletme takviminize kaydeder — manuel işlem gerektirmez",
+          "cta": "Yapay Zeka Randevusunu Etkinleştir"
+        },
+        "problem": {
+          "title": "Manuel Randevular Zaman Kaybettirir ve Müşteri Kaybına Yol Açar",
+          "description": "Kaçırılan aramalar, cevaplanmayan mesajlar ve randevu karışıklıkları — manuel randevu sistemi her gün müşteri kaybetmenize neden olur.",
+          "painPoints": [
+            "Mesai saatlerinde kaçırılan aramalar",
+            "Manuel olarak programları kontrol etmek için harcanan zaman",
+            "Çifte randevu karışıklığı",
+            "Beklemeyen ve başka yere giden müşteriler"
+          ]
+        },
+        "solution": {
+          "title": "Kendi Kendine Çalışan Bir Randevu Sistemi",
+          "description": "Yapay zekamız takviminizi kontrol eder, müsait alanları bulur ve randevuyu otomatik olarak kaydeder — müşteri anında onay alır.",
+          "differentiators": [
+            "Doğrudan takviminize otomatik randevu",
+            "Müşteri için anında onay",
+            "Çifte randevuların önlenmesi",
+            "Manuel müdahale olmadan 7/24 çalışır"
+          ]
+        },
+        "benefits": [
+          {
+            "icon": "Calendar",
+            "title": "Anında Randevu",
+            "description": "Müşteriler personel yanıtı beklemeden anında randevu alır."
+          },
+          {
+            "icon": "Clock",
+            "title": "Zaman Tasarrufu",
+            "description": "Randevu planlaması için telefon görüşmeleri ve mesaj ihtiyacını ortadan kaldırır."
+          },
+          {
+            "icon": "Shield",
+            "title": "Sıfır Çakışma",
+            "description": "Yapay zeka programları kontrol eder ve çifte randevuları önler."
+          },
+          {
+            "icon": "Bell",
+            "title": "Otomatik Bildirimler",
+            "description": "Her yeni randevu için telefonunuza anında bildirim alın."
+          },
+          {
+            "icon": "RefreshCw",
+            "title": "Otomatik Hatırlatmalar",
+            "description": "Müşteriler randevularından önce hatırlatma alır, gelmeme oranı düşer."
+          },
+          {
+            "icon": "BarChart",
+            "title": "Randevu İstatistikleri",
+            "description": "Randevu hacmi, popüler zaman dilimleri ve trendler hakkında raporlar."
+          }
+        ],
+        "features": {
+          "included": [
+            "İşletme takvimi entegrasyonu",
+            "Otomatik randevu oluşturma",
+            "Müşteriye anında onay",
+            "Çifte randevu önleme",
+            "İşletme sahibi bildirimleri",
+            "Otomatik randevu hatırlatmaları"
+          ],
+          "additional": [
+            "Ödeme sistemi entegrasyonu",
+            "Aylık performans raporları",
+            "Çoklu şube yönetimi",
+            "Özel çalışma saatleri yapılandırması"
+          ]
+        },
+        "idealFor": [
+          {
+            "type": "Diş Klinikleri",
+            "description": "Kontrol, temizlik ve tedaviler için otomatik randevu — telefon aramadan."
+          },
+          {
+            "type": "Güzellik Salonları",
+            "description": "Müşteriler tercih ettikleri hizmeti ve zamanı doğrudan yapay zeka üzerinden seçer."
+          },
+          {
+            "type": "Spor Salonları ve Fizik Tedavi",
+            "description": "Antrenman, fizik tedavi veya danışmanlık randevuları — 7/24."
+          }
+        ],
+        "process": {
+          "steps": [
+            {
+              "title": "Program Analizi",
+              "description": "Program yapınızı, hizmetlerinizi ve randevu sürelerini analiz ediyoruz."
+            },
+            {
+              "title": "Takvim Entegrasyonu",
+              "description": "Yapay zekayı gerçek zamanlı senkronizasyon için işletme takviminize bağlıyoruz."
+            },
+            {
+              "title": "Kural Yapılandırması",
+              "description": "Kuralları belirliyoruz — çalışma saatleri, molalar, randevu süreleri, aralıklar."
+            },
+            {
+              "title": "Test ve Başlatma",
+              "description": "Gerçek randevuları test ediyor ve sistemi canlı olarak başlatıyoruz."
+            },
+            {
+              "title": "Sürekli İzleme",
+              "description": "Performansı izliyor ve randevu sürecini optimize ediyoruz."
+            }
+          ]
+        },
+        "cta": {
+          "title": "Otomatik Randevulara Hazır mısınız?",
+          "subtitle": "Telefon aramalarını ve randevu karışıklığını ortadan kaldıralım",
+          "primary": "Randevuyu Etkinleştir",
+          "secondary": "Daha Fazla Bilgi"
+        }
+      },
+      "ai-lead-followup": {
+        "hero": {
+          "title": "Reklamlardan Anında Lead Takibi",
+          "subtitle": "Birisi Facebook veya Instagram reklam formunuzu doldurduğunda yapay zeka otomatik olarak yanıt verir",
+          "cta": "Yapay Zeka Takibini Etkinleştir"
+        },
+        "problem": {
+          "title": "Reklam Leadleri Takip Edilmezse Kaybolur",
+          "description": "Birisi reklam formunuzu doldurur — ama kimse hemen iletişime geçmez. Yanıt gecikmesi ne kadar uzun olursa satış şansı o kadar düşer.",
+          "painPoints": [
+            "Form dolduran ama hiç iletişime geçilmeyen leadler",
+            "Form gönderimi ile ilk temas arasındaki uzun gecikmeler",
+            "Kaybolan veya unutulan müşteri verileri",
+            "Gerçek sonuçlar olmadan harcanan reklam bütçesi"
+          ]
+        },
+        "solution": {
+          "title": "Saniyeler İçinde Otomatik Takip",
+          "description": "Birisi reklam formunuzu doldurduğunda yapay zekamız anında yanıt verir — verileri kaydeder, sizi bilgilendirir ve lead ile iletişimi sürdürür.",
+          "differentiators": [
+            "Saniyeler içinde otomatik yanıt",
+            "Her leadın verileri otomatik kaydedilir",
+            "İşletme sahibine anında bildirim",
+            "Reklamlardan artırılmış dönüşüm oranı"
+          ]
+        },
+        "benefits": [
+          {
+            "icon": "Zap",
+            "title": "Saniyeler İçinde Yanıt",
+            "description": "Yapay zeka form gönderiminden hemen sonra lead ile iletişime geçer — gecikme yok."
+          },
+          {
+            "icon": "Database",
+            "title": "Otomatik Depolama",
+            "description": "Her lead otomatik olarak kaydedilir — hiçbir müşteri kaybolmaz."
+          },
+          {
+            "icon": "Bell",
+            "title": "İşletme Sahibi Bildirimi",
+            "description": "Birisi reklam formunuzu doldurduğunda anında bildirim alın."
+          },
+          {
+            "icon": "TrendingUp",
+            "title": "Artırılmış Dönüşümler",
+            "description": "Hızlı takip dönüşüm şansını 3 kata kadar artırır."
+          },
+          {
+            "icon": "PieChart",
+            "title": "Detaylı Raporlar",
+            "description": "Reklamlarınızdan kaç lead geldiğini ve kaçının dönüştüğünü görün."
+          },
+          {
+            "icon": "Target",
+            "title": "Daha Yüksek ROI",
+            "description": "Hiçbir lead kaybetmeyerek reklam yatırım getirinizi maksimize edin."
+          }
+        ],
+        "features": {
+          "included": [
+            "Facebook Lead Ads entegrasyonu",
+            "Instagram Lead Ads entegrasyonu",
+            "Anında otomatik yanıt",
+            "Müşteri verilerinin depolanması",
+            "Gerçek zamanlı bildirimler",
+            "Lead yönetim paneli"
+          ],
+          "additional": [
+            "Mevcut CRM entegrasyonu",
+            "Aylık performans raporları",
+            "Otomatik e-posta takibi",
+            "Reklam kampanyasına göre lead segmentasyonu"
+          ]
+        },
+        "idealFor": [
+          {
+            "type": "Mevcut Reklam Müşterileri",
+            "description": "WebLaunch ile zaten reklam veren ve sonuçlarını maksimize etmek isteyen işletmeler."
+          },
+          {
+            "type": "Yüksek Lead Hacimli İşletmeler",
+            "description": "Reklamlardan çok sayıda lead alan ve bunları manuel olarak takip edemeyen şirketler."
+          },
+          {
+            "type": "Profesyonel Hizmetler",
+            "description": "Her leade anında yanıt vermek isteyen klinikler, stüdyolar, ajanslar ve işletmeler."
+          }
+        ],
+        "process": {
+          "steps": [
+            {
+              "title": "Reklam Bağlantısı",
+              "description": "Yapay zekayı Facebook ve Instagram üzerindeki mevcut kampanyalarınıza bağlıyoruz."
+            },
+            {
+              "title": "Mesaj Yapılandırması",
+              "description": "Formunuz doldurulduğunda gönderilecek otomatik mesajları oluşturuyoruz."
+            },
+            {
+              "title": "Depolama Entegrasyonu",
+              "description": "Her leadın sisteminizde otomatik olarak kaydedilmesini yapılandırıyoruz."
+            },
+            {
+              "title": "Test ve Başlatma",
+              "description": "Tüm akışı test ediyor ve otomatik takibi başlatıyoruz."
+            },
+            {
+              "title": "İzleme ve Raporlama",
+              "description": "Performansı izliyor ve takip sonuçları hakkında raporlar sunuyoruz."
+            }
+          ]
+        },
+        "cta": {
+          "title": "Hiçbir Lead Kaybetmemeye Hazır mısınız?",
+          "subtitle": "Her reklam leadinin anında yanıt aldığından emin olalım",
+          "primary": "Takibi Etkinleştir",
+          "secondary": "Daha Fazla Bilgi"
+        }
       }
     },
     "common": {
@@ -2216,7 +2599,10 @@
         "email": "Kurumsal E-posta Kurulumu",
         "lead-forms": "Potansiyel Müşteri Formları",
         "maintenance": "Web Sitesi Bakımı",
-        "landing-pages": "Açılış Sayfaları"
+        "landing-pages": "Açılış Sayfaları",
+        "ai-assistant": "Yapay Zeka Asistanı",
+        "ai-bookings": "Yapay Zeka ile Randevu",
+        "ai-lead-followup": "Reklam Müşteri Takibi"
       },
       "languages": {
         "albanian": "Arnavutça",

@@ -11,6 +11,9 @@ import {
   FileText,
   Settings,
   Layout,
+  Bot,
+  CalendarCheck,
+  Zap,
   type LucideIcon,
 } from 'lucide-react';
 import { ServiceConfig, ServiceHeroData } from '@/lib/services/types';
@@ -30,6 +33,9 @@ const serviceIcons = {
   'lead-forms': FileText,
   maintenance: Settings,
   'landing-pages': Layout,
+  'ai-assistant': Bot,
+  'ai-bookings': CalendarCheck,
+  'ai-lead-followup': Zap,
 } as const satisfies Record<string, LucideIcon>;
 
 interface ServiceHeroProps {

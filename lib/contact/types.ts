@@ -10,6 +10,9 @@ export const SERVICE_IDS = [
   'lead-forms',
   'maintenance',
   'landing-pages',
+  'ai-assistant',
+  'ai-bookings',
+  'ai-lead-followup',
 ] as const;
 
 export type ServiceId = (typeof SERVICE_IDS)[number];
