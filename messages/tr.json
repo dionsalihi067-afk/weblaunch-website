@@ -113,7 +113,7 @@
         },
         "ai-assistant": {
           "title": "Yapay Zeka Asistanı",
-          "description": "Instagram, Messenger ve web sitenizde müşteri sorularına 7/24 otomatik yanıtlar."
+          "description": "Instagram, Messenger, WhatsApp ve web sitenizde müşteri sorularına 7/24 otomatik yanıtlar."
         },
         "ai-bookings": {
           "title": "Yapay Zeka ile Randevu",
@@ -235,7 +235,7 @@
         "description": "Ziyaretçileri müşterilere dönüştürmeye odaklanan profesyonel tasarlanmış landing sayfalarıyla kampanya performansını artırın."
       },
       "ai-assistant": {
-        "title": "Instagram, Messenger ve Web Sitesi için Yapay Zeka Asistanı | WEB LAUNCH",
+        "title": "Instagram, Messenger, WhatsApp ve Web Sitesi için Yapay Zeka Asistanı | WEB LAUNCH",
         "description": "Soruları yanıtlayan, müşteri bilgilerini kaydeden ve sizi bilgilendiren 7/24 yapay zeka destekli müşteri asistanı."
       },
       "ai-bookings": {
@@ -2076,13 +2076,13 @@
       },
       "ai-assistant": {
         "hero": {
-          "title": "Instagram, Messenger ve Web Sitesi için Yapay Zeka Asistanı",
+          "title": "Instagram, Messenger, WhatsApp ve Web Sitesi için Yapay Zeka Asistanı",
           "subtitle": "Müşterileriniz için 7/24 otomatik yanıtlar — işletme bilgileri, çalışma saatleri, menü, konum ve daha fazlası",
           "cta": "Yapay Zeka Asistanını Etkinleştir"
         },
         "problem": {
           "title": "Müşteriler Anında Yanıt Bekliyor",
-          "description": "Cevaplanmayan her mesaj kaybedilen bir müşteridir. İşletmeler Instagram, Messenger ve web sitelerinde 7/24 yanıt veremedikleri için fırsatları kaçırıyor.",
+          "description": "Cevaplanmayan her mesaj kaybedilen bir müşteridir. İşletmeler Instagram, Messenger, WhatsApp ve web sitelerinde 7/24 yanıt veremedikleri için fırsatları kaçırıyor.",
           "painPoints": [
             "Gece ve hafta sonlarında cevaplanmayan mesajlar",
             "Yanıt alamayan müşterilerin rakiplere gitmesi",
@@ -2092,7 +2092,7 @@
         },
         "solution": {
           "title": "7/24 Çalışan Yapay Zeka Asistanınız",
-          "description": "Yapay zeka asistanımız Instagram, Messenger ve web sitenizde anında yanıt verir — işletme bilgilerini sunar, müşteri verilerini toplar ve sizi bilgilendirir.",
+          "description": "Yapay zeka asistanımız Instagram, Messenger, WhatsApp ve web sitenizde anında yanıt verir — işletme bilgilerini sunar, müşteri verilerini toplar ve sizi bilgilendirir.",
           "differentiators": [
             "Her platformda anında yanıtlar",
             "Müşteri adı ve iletişim bilgilerini otomatik toplama",
@@ -2129,7 +2129,7 @@
           {
             "icon": "Globe",
             "title": "Çoklu Platform",
-            "description": "Instagram, Messenger ve web sitenizde aynı anda çalışır."
+            "description": "Instagram, Messenger, WhatsApp ve web sitenizde aynı anda çalışır."
           }
         ],
         "features": {
@@ -2176,7 +2176,7 @@
             },
             {
               "title": "Platform Entegrasyonu",
-              "description": "Asistanı Instagram, Messenger ve web sitenize bağlıyoruz."
+              "description": "Asistanı Instagram, Messenger, WhatsApp ve web sitenize bağlıyoruz."
             },
             {
               "title": "Test ve Başlatma",
@@ -2916,6 +2916,97 @@
               "whatsapp": "WhatsApp",
               "purchase": "Satın Al",
               "other": "Diğer"
+            }
+          }
+        },
+        "ai-assistant": {
+          "describe": "İşletmenizi ve ne sattığınızı açıklayın",
+          "platforms": "Asistan hangi platformlarda çalışmalı?",
+          "commonQuestions": "Müşteriler genellikle hangi soruları sorar?",
+          "websiteUrl": "Web sitesi URL'si (İsteğe bağlı)",
+          "websiteUrlPlaceholder": "https://ornek.com",
+          "tone": "Asistan tonu",
+          "languages": "Asistan hangi dilleri konuşmalı?",
+          "handoff": "Asistan ne zaman bir insana devretmeli?",
+          "sections": {
+            "business": "İşletme Detayları",
+            "behavior": "Asistan Davranışı"
+          },
+          "options": {
+            "platforms": {
+              "instagram": "Instagram",
+              "messenger": "Messenger",
+              "whatsapp": "WhatsApp",
+              "website": "Web Sitesi"
+            },
+            "tone": {
+              "formal": "Resmi",
+              "friendly": "Samimi",
+              "casual": "Rahat"
+            },
+            "languages": {
+              "albanian": "Arnavutça",
+              "english": "İngilizce",
+              "german": "Almanca"
+            }
+          }
+        },
+        "ai-bookings": {
+          "describe": "İşletmenizi açıklayın",
+          "services": "Hangi hizmetleri veya randevuları sunuyorsunuz?",
+          "currentMethod": "Müşteriler şu anda nasıl rezervasyon yapıyor?",
+          "hours": "Çalışma saatleri",
+          "hoursPlaceholder": "örn. Pzt–Cum 09:00–17:00",
+          "duration": "Ortalama randevu süresi",
+          "durationPlaceholder": "örn. 30 dk, 1 saat",
+          "platforms": "Rezervasyon hangi platformlarda mevcut olmalı?",
+          "sections": {
+            "business": "İşletme Detayları",
+            "schedule": "Program & Uygunluk"
+          },
+          "options": {
+            "currentMethod": {
+              "phone": "Telefon",
+              "email": "E-posta",
+              "social": "Sosyal Medya",
+              "none": "Henüz sistem yok"
+            },
+            "platforms": {
+              "instagram": "Instagram",
+              "messenger": "Messenger",
+              "whatsapp": "WhatsApp",
+              "website": "Web Sitesi"
+            }
+          }
+        },
+        "ai-lead-followup": {
+          "describe": "İşletmenizi ve teklifinizi açıklayın",
+          "leadSources": "Potansiyel müşteriler nereden geliyor?",
+          "responseTime": "İstenen yanıt süresi",
+          "channels": "Takip kanalları",
+          "goal": "Takibin amacı nedir?",
+          "sections": {
+            "leads": "Potansiyel Müşteri Bilgileri",
+            "followup": "Takip Stratejisi"
+          },
+          "options": {
+            "leadSources": {
+              "instagram": "Instagram",
+              "facebook": "Facebook",
+              "website": "Web Sitesi",
+              "ads": "Reklamlar",
+              "referrals": "Tavsiyeler"
+            },
+            "responseTime": {
+              "instant": "Anında",
+              "within-hour": "1 saat içinde",
+              "same-day": "Aynı gün"
+            },
+            "channels": {
+              "whatsapp": "WhatsApp",
+              "sms": "SMS",
+              "email": "E-posta",
+              "messenger": "Messenger"
             }
           }
         }

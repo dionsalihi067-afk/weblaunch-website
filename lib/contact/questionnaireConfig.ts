@@ -590,6 +590,179 @@ export const QUESTIONNAIRES: ServiceQuestionnaireConfig[] = [
       },
     ],
   },
+  {
+    id: 'ai-assistant',
+    sections: [
+      {
+        id: 'business',
+        titleKey: 'sections.business',
+        fields: [
+          { id: 'describe', type: 'textarea', labelKey: 'describe', required: true },
+          {
+            id: 'platforms',
+            type: 'checkbox',
+            labelKey: 'platforms',
+            required: true,
+            options: [
+              { value: 'instagram', labelKey: 'options.platforms.instagram' },
+              { value: 'messenger', labelKey: 'options.platforms.messenger' },
+              { value: 'whatsapp', labelKey: 'options.platforms.whatsapp' },
+              { value: 'website', labelKey: 'options.platforms.website' },
+            ],
+          },
+          { id: 'commonQuestions', type: 'textarea', labelKey: 'commonQuestions', required: true },
+          {
+            id: 'websiteUrl',
+            type: 'url',
+            labelKey: 'websiteUrl',
+            required: false,
+            placeholderKey: 'websiteUrlPlaceholder',
+          },
+        ],
+      },
+      {
+        id: 'behavior',
+        titleKey: 'sections.behavior',
+        fields: [
+          {
+            id: 'tone',
+            type: 'radio',
+            labelKey: 'tone',
+            required: true,
+            options: [
+              { value: 'formal', labelKey: 'options.tone.formal' },
+              { value: 'friendly', labelKey: 'options.tone.friendly' },
+              { value: 'casual', labelKey: 'options.tone.casual' },
+            ],
+          },
+          {
+            id: 'languages',
+            type: 'checkbox',
+            labelKey: 'languages',
+            required: true,
+            options: [
+              { value: 'albanian', labelKey: 'options.languages.albanian' },
+              { value: 'english', labelKey: 'options.languages.english' },
+              { value: 'german', labelKey: 'options.languages.german' },
+            ],
+          },
+          { id: 'handoff', type: 'textarea', labelKey: 'handoff' },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'ai-bookings',
+    sections: [
+      {
+        id: 'business',
+        titleKey: 'sections.business',
+        fields: [
+          { id: 'describe', type: 'textarea', labelKey: 'describe', required: true },
+          { id: 'services', type: 'textarea', labelKey: 'services', required: true },
+          {
+            id: 'currentMethod',
+            type: 'radio',
+            labelKey: 'currentMethod',
+            required: true,
+            options: [
+              { value: 'phone', labelKey: 'options.currentMethod.phone' },
+              { value: 'email', labelKey: 'options.currentMethod.email' },
+              { value: 'social', labelKey: 'options.currentMethod.social' },
+              { value: 'none', labelKey: 'options.currentMethod.none' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'schedule',
+        titleKey: 'sections.schedule',
+        fields: [
+          {
+            id: 'hours',
+            type: 'text',
+            labelKey: 'hours',
+            required: true,
+            placeholderKey: 'hoursPlaceholder',
+          },
+          {
+            id: 'duration',
+            type: 'text',
+            labelKey: 'duration',
+            required: true,
+            placeholderKey: 'durationPlaceholder',
+          },
+          {
+            id: 'platforms',
+            type: 'checkbox',
+            labelKey: 'platforms',
+            required: true,
+            options: [
+              { value: 'instagram', labelKey: 'options.platforms.instagram' },
+              { value: 'messenger', labelKey: 'options.platforms.messenger' },
+              { value: 'whatsapp', labelKey: 'options.platforms.whatsapp' },
+              { value: 'website', labelKey: 'options.platforms.website' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'ai-lead-followup',
+    sections: [
+      {
+        id: 'leads',
+        titleKey: 'sections.leads',
+        fields: [
+          { id: 'describe', type: 'textarea', labelKey: 'describe', required: true },
+          {
+            id: 'leadSources',
+            type: 'checkbox',
+            labelKey: 'leadSources',
+            required: true,
+            options: [
+              { value: 'instagram', labelKey: 'options.leadSources.instagram' },
+              { value: 'facebook', labelKey: 'options.leadSources.facebook' },
+              { value: 'website', labelKey: 'options.leadSources.website' },
+              { value: 'ads', labelKey: 'options.leadSources.ads' },
+              { value: 'referrals', labelKey: 'options.leadSources.referrals' },
+            ],
+          },
+          {
+            id: 'responseTime',
+            type: 'radio',
+            labelKey: 'responseTime',
+            required: true,
+            options: [
+              { value: 'instant', labelKey: 'options.responseTime.instant' },
+              { value: 'within-hour', labelKey: 'options.responseTime.within-hour' },
+              { value: 'same-day', labelKey: 'options.responseTime.same-day' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'followup',
+        titleKey: 'sections.followup',
+        fields: [
+          {
+            id: 'channels',
+            type: 'checkbox',
+            labelKey: 'channels',
+            required: true,
+            options: [
+              { value: 'whatsapp', labelKey: 'options.channels.whatsapp' },
+              { value: 'sms', labelKey: 'options.channels.sms' },
+              { value: 'email', labelKey: 'options.channels.email' },
+              { value: 'messenger', labelKey: 'options.channels.messenger' },
+            ],
+          },
+          { id: 'goal', type: 'textarea', labelKey: 'goal', required: true },
+        ],
+      },
+    ],
+  },
 ];
 
 export function getQuestionnaire(serviceId: string): ServiceQuestionnaireConfig | undefined {

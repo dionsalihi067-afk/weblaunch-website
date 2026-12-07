@@ -3,7 +3,7 @@ import { locales } from './i18n';
 
 export default createMiddleware({
   locales,
-  defaultLocale: 'al',
+  defaultLocale: 'en',
   localePrefix: 'always',
   localeDetection: false
 });

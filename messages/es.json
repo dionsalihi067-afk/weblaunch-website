@@ -113,7 +113,7 @@
         },
         "ai-assistant": {
           "title": "Asistente IA",
-          "description": "Respuestas automáticas 24/7 en Instagram, Messenger y tu sitio web para consultas de clientes."
+          "description": "Respuestas automáticas 24/7 en Instagram, Messenger, WhatsApp y tu sitio web para consultas de clientes."
         },
         "ai-bookings": {
           "title": "Reservas con IA",
@@ -235,8 +235,8 @@
         "description": "Aumenta rendimiento campañas con landing pages profesionalmente diseñadas enfocadas en convertir visitantes en clientes."
       },
       "ai-assistant": {
-        "title": "Asistente IA para Instagram, Messenger y Web | WEB LAUNCH",
-        "description": "Asistente de clientes con IA 24/7 que responde preguntas, captura leads y te notifica — en Instagram, Messenger y tu sitio web."
+        "title": "Asistente IA para Instagram, Messenger, WhatsApp y Web | WEB LAUNCH",
+        "description": "Asistente de clientes con IA 24/7 que responde preguntas, captura leads y te notifica — en Instagram, Messenger, WhatsApp y tu sitio web."
       },
       "ai-bookings": {
         "title": "Reservas Automáticas con IA | WEB LAUNCH",
@@ -2076,13 +2076,13 @@
       },
       "ai-assistant": {
         "hero": {
-          "title": "Asistente de IA para Instagram, Messenger y Sitio Web",
+          "title": "Asistente de IA para Instagram, Messenger, WhatsApp y Sitio Web",
           "subtitle": "Respuestas automáticas 24/7 para tus clientes — información del negocio, horarios, menú, ubicación y más",
           "cta": "Activar Asistente de IA"
         },
         "problem": {
           "title": "Los Clientes Esperan Respuestas Inmediatas",
-          "description": "Cada mensaje sin responder es un cliente perdido. Los negocios pierden oportunidades porque no pueden responder 24/7 en Instagram, Messenger y su sitio web.",
+          "description": "Cada mensaje sin responder es un cliente perdido. Los negocios pierden oportunidades porque no pueden responder 24/7 en Instagram, Messenger, WhatsApp y su sitio web.",
           "painPoints": [
             "Mensajes sin responder durante noches y fines de semana",
             "Clientes que se van a la competencia por falta de respuesta",
@@ -2092,7 +2092,7 @@
         },
         "solution": {
           "title": "Tu Asistente de IA que Trabaja 24/7",
-          "description": "Nuestro asistente de IA responde instantáneamente en Instagram, Messenger y tu sitio web — proporciona información del negocio, recopila datos de clientes y te notifica.",
+          "description": "Nuestro asistente de IA responde instantáneamente en Instagram, Messenger, WhatsApp y tu sitio web — proporciona información del negocio, recopila datos de clientes y te notifica.",
           "differentiators": [
             "Respuestas instantáneas en todas las plataformas",
             "Recopilación automática de nombre y contacto del cliente",
@@ -2129,7 +2129,7 @@
           {
             "icon": "Globe",
             "title": "Multiplataforma",
-            "description": "Funciona simultáneamente en Instagram, Messenger y tu sitio web."
+            "description": "Funciona simultáneamente en Instagram, Messenger, WhatsApp y tu sitio web."
           }
         ],
         "features": {
@@ -2176,7 +2176,7 @@
             },
             {
               "title": "Integración de Plataformas",
-              "description": "Conectamos el asistente a Instagram, Messenger y tu sitio web."
+              "description": "Conectamos el asistente a Instagram, Messenger, WhatsApp y tu sitio web."
             },
             {
               "title": "Pruebas y Lanzamiento",
@@ -2916,6 +2916,97 @@
               "whatsapp": "WhatsApp",
               "purchase": "Comprar",
               "other": "Otro"
+            }
+          }
+        },
+        "ai-assistant": {
+          "describe": "Describe tu negocio y lo que vendes",
+          "platforms": "¿En qué plataformas debe funcionar el asistente?",
+          "commonQuestions": "¿Qué preguntas suelen hacer los clientes?",
+          "websiteUrl": "URL del sitio (Opcional)",
+          "websiteUrlPlaceholder": "https://ejemplo.com",
+          "tone": "Tono del asistente",
+          "languages": "¿Qué idiomas debe hablar el asistente?",
+          "handoff": "¿Cuándo debe el asistente transferir a un humano?",
+          "sections": {
+            "business": "Detalles del negocio",
+            "behavior": "Comportamiento del asistente"
+          },
+          "options": {
+            "platforms": {
+              "instagram": "Instagram",
+              "messenger": "Messenger",
+              "whatsapp": "WhatsApp",
+              "website": "Sitio web"
+            },
+            "tone": {
+              "formal": "Formal",
+              "friendly": "Amigable",
+              "casual": "Informal"
+            },
+            "languages": {
+              "albanian": "Albanés",
+              "english": "Inglés",
+              "german": "Alemán"
+            }
+          }
+        },
+        "ai-bookings": {
+          "describe": "Describe tu negocio",
+          "services": "¿Qué servicios o citas ofreces?",
+          "currentMethod": "¿Cómo reservan los clientes actualmente?",
+          "hours": "Horario comercial",
+          "hoursPlaceholder": "ej. Lun–Vie 09:00–17:00",
+          "duration": "Duración promedio de la cita",
+          "durationPlaceholder": "ej. 30 min, 1 hora",
+          "platforms": "¿En qué plataformas debe estar disponible la reserva?",
+          "sections": {
+            "business": "Detalles del negocio",
+            "schedule": "Horario y disponibilidad"
+          },
+          "options": {
+            "currentMethod": {
+              "phone": "Teléfono",
+              "email": "Correo electrónico",
+              "social": "Redes sociales",
+              "none": "Sin sistema aún"
+            },
+            "platforms": {
+              "instagram": "Instagram",
+              "messenger": "Messenger",
+              "whatsapp": "WhatsApp",
+              "website": "Sitio web"
+            }
+          }
+        },
+        "ai-lead-followup": {
+          "describe": "Describe tu negocio y tu oferta",
+          "leadSources": "¿De dónde vienen tus leads?",
+          "responseTime": "Tiempo de respuesta deseado",
+          "channels": "Canales de seguimiento",
+          "goal": "¿Cuál es el objetivo del seguimiento?",
+          "sections": {
+            "leads": "Información de leads",
+            "followup": "Estrategia de seguimiento"
+          },
+          "options": {
+            "leadSources": {
+              "instagram": "Instagram",
+              "facebook": "Facebook",
+              "website": "Sitio web",
+              "ads": "Anuncios",
+              "referrals": "Referencias"
+            },
+            "responseTime": {
+              "instant": "Instantáneo",
+              "within-hour": "Dentro de 1 hora",
+              "same-day": "El mismo día"
+            },
+            "channels": {
+              "whatsapp": "WhatsApp",
+              "sms": "SMS",
+              "email": "Correo electrónico",
+              "messenger": "Messenger"
             }
           }
         }

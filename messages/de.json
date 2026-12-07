@@ -113,7 +113,7 @@
         },
         "ai-assistant": {
           "title": "KI-Assistent",
-          "description": "Automatische Antworten rund um die Uhr auf Instagram, Messenger und Ihrer Website."
+          "description": "Automatische Antworten rund um die Uhr auf Instagram, Messenger, WhatsApp und Ihrer Website."
         },
         "ai-bookings": {
           "title": "KI-Buchungen",
@@ -235,8 +235,8 @@
         "description": "Steigern Sie Kampagnen-Performance mit professionell gestalteten Landing Pages, die Besucher in Kunden konvertieren."
       },
       "ai-assistant": {
-        "title": "KI-Assistent für Instagram, Messenger & Website | WEB LAUNCH",
-        "description": "24/7 KI-gestützter Kundenassistent — beantwortet Fragen, erfasst Kontakte und benachrichtigt Sie auf Instagram, Messenger und Ihrer Website."
+        "title": "KI-Assistent für Instagram, Messenger, WhatsApp & Website | WEB LAUNCH",
+        "description": "24/7 KI-gestützter Kundenassistent — beantwortet Fragen, erfasst Kontakte und benachrichtigt Sie auf Instagram, Messenger, WhatsApp und Ihrer Website."
       },
       "ai-bookings": {
         "title": "Automatische KI-Terminbuchung | WEB LAUNCH",
@@ -2076,13 +2076,13 @@
       },
       "ai-assistant": {
         "hero": {
-          "title": "KI-Assistent für Instagram, Messenger & Website",
+          "title": "KI-Assistent für Instagram, Messenger, WhatsApp & Website",
           "subtitle": "Rund um die Uhr automatisierte Antworten für Ihre Kunden — Geschäftsinformationen, Öffnungszeiten, Speisekarte, Standort und mehr",
           "cta": "KI-Assistent aktivieren"
         },
         "problem": {
           "title": "Kunden erwarten sofortige Antworten",
-          "description": "Jede unbeantwortete Nachricht ist ein verlorener Kunde. Unternehmen verlieren Chancen, weil sie nicht rund um die Uhr auf Instagram, Messenger und ihrer Website antworten können.",
+          "description": "Jede unbeantwortete Nachricht ist ein verlorener Kunde. Unternehmen verlieren Chancen, weil sie nicht rund um die Uhr auf Instagram, Messenger, WhatsApp und ihrer Website antworten können.",
           "painPoints": [
             "Unbeantwortete Nachrichten nachts und am Wochenende",
             "Kunden, die zur Konkurrenz wechseln, wenn sie keine Antwort erhalten",
@@ -2092,7 +2092,7 @@
         },
         "solution": {
           "title": "Ihr KI-Assistent, der rund um die Uhr arbeitet",
-          "description": "Unser KI-Assistent antwortet sofort auf Instagram, Messenger und Ihrer Website — liefert Geschäftsinformationen, erfasst Kundendaten und benachrichtigt Sie.",
+          "description": "Unser KI-Assistent antwortet sofort auf Instagram, Messenger, WhatsApp und Ihrer Website — liefert Geschäftsinformationen, erfasst Kundendaten und benachrichtigt Sie.",
           "differentiators": [
             "Sofortige Antworten auf jeder Plattform",
             "Automatische Erfassung von Kundenname und Kontaktdaten",
@@ -2129,7 +2129,7 @@
           {
             "icon": "Globe",
             "title": "Multi-Plattform",
-            "description": "Funktioniert gleichzeitig auf Instagram, Messenger und Ihrer Website."
+            "description": "Funktioniert gleichzeitig auf Instagram, Messenger, WhatsApp und Ihrer Website."
           }
         ],
         "features": {
@@ -2176,7 +2176,7 @@
             },
             {
               "title": "Plattform-Integration",
-              "description": "Wir verbinden den Assistenten mit Ihrem Instagram, Messenger und Ihrer Website."
+              "description": "Wir verbinden den Assistenten mit Ihrem Instagram, Messenger, WhatsApp und Ihrer Website."
             },
             {
               "title": "Test & Start",
@@ -2916,6 +2916,97 @@
               "whatsapp": "WhatsApp",
               "purchase": "Kaufen",
               "other": "Andere"
+            }
+          }
+        },
+        "ai-assistant": {
+          "describe": "Beschreiben Sie Ihr Unternehmen und was Sie verkaufen",
+          "platforms": "Auf welchen Plattformen soll der Assistent arbeiten?",
+          "commonQuestions": "Welche Fragen stellen Kunden häufig?",
+          "websiteUrl": "Website-URL (Optional)",
+          "websiteUrlPlaceholder": "https://beispiel.de",
+          "tone": "Ton des Assistenten",
+          "languages": "Welche Sprachen soll der Assistent sprechen?",
+          "handoff": "Wann soll der Assistent an einen Menschen übergeben?",
+          "sections": {
+            "business": "Unternehmensdetails",
+            "behavior": "Verhalten des Assistenten"
+          },
+          "options": {
+            "platforms": {
+              "instagram": "Instagram",
+              "messenger": "Messenger",
+              "whatsapp": "WhatsApp",
+              "website": "Webseite"
+            },
+            "tone": {
+              "formal": "Formell",
+              "friendly": "Freundlich",
+              "casual": "Locker"
+            },
+            "languages": {
+              "albanian": "Albanisch",
+              "english": "Englisch",
+              "german": "Deutsch"
+            }
+          }
+        },
+        "ai-bookings": {
+          "describe": "Beschreiben Sie Ihr Unternehmen",
+          "services": "Welche Dienstleistungen oder Termine bieten Sie an?",
+          "currentMethod": "Wie buchen Kunden derzeit?",
+          "hours": "Geschäftszeiten",
+          "hoursPlaceholder": "z.B. Mo–Fr 09:00–17:00",
+          "duration": "Durchschnittliche Termindauer",
+          "durationPlaceholder": "z.B. 30 Min, 1 Stunde",
+          "platforms": "Auf welchen Plattformen soll die Buchung verfügbar sein?",
+          "sections": {
+            "business": "Unternehmensdetails",
+            "schedule": "Zeitplan & Verfügbarkeit"
+          },
+          "options": {
+            "currentMethod": {
+              "phone": "Telefon",
+              "email": "E-Mail",
+              "social": "Soziale Medien",
+              "none": "Noch kein System"
+            },
+            "platforms": {
+              "instagram": "Instagram",
+              "messenger": "Messenger",
+              "whatsapp": "WhatsApp",
+              "website": "Webseite"
+            }
+          }
+        },
+        "ai-lead-followup": {
+          "describe": "Beschreiben Sie Ihr Unternehmen und Ihr Angebot",
+          "leadSources": "Woher kommen Ihre Leads?",
+          "responseTime": "Gewünschte Antwortzeit",
+          "channels": "Follow-Up-Kanäle",
+          "goal": "Was ist das Ziel des Follow-Ups?",
+          "sections": {
+            "leads": "Lead-Informationen",
+            "followup": "Follow-Up-Strategie"
+          },
+          "options": {
+            "leadSources": {
+              "instagram": "Instagram",
+              "facebook": "Facebook",
+              "website": "Webseite",
+              "ads": "Werbeanzeigen",
+              "referrals": "Empfehlungen"
+            },
+            "responseTime": {
+              "instant": "Sofort",
+              "within-hour": "Innerhalb 1 Stunde",
+              "same-day": "Am selben Tag"
+            },
+            "channels": {
+              "whatsapp": "WhatsApp",
+              "sms": "SMS",
+              "email": "E-Mail",
+              "messenger": "Messenger"
             }
           }
         }

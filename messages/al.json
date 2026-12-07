@@ -112,7 +112,7 @@
           "description": "Faqe me konvertim të lartë, të dizajnuara posaçërisht për fushata marketingu."
         },
         "ai-assistant": {
-          "title": "Asistent AI për Instagram, Messenger & Website",
+          "title": "Asistent AI për Instagram, Messenger, WhatsApp & Website",
           "description": "Përgjigje automatike 24/7 për pyetjet e klientëve rreth orarit, menysë, vendndodhjes dhe më shumë. Kap emrat dhe kontaktet e klientëve."
         },
         "ai-bookings": {
@@ -235,8 +235,8 @@
         "description": "Rrit performancën e fushatave me landing pages të dizajnuara profesionalisht të fokusuara në konvertimin e vizitorëve në klientë."
       },
       "ai-assistant": {
-        "title": "Asistent AI për Instagram, Messenger & Website | WEB LAUNCH",
-        "description": "Përgjigje automatike 24/7 për klientët tuaj në Instagram, Messenger dhe website. Kap informacionet e klientëve dhe njofton stafin kur nevojitet."
+        "title": "Asistent AI për Instagram, Messenger, WhatsApp & Website | WEB LAUNCH",
+        "description": "Përgjigje automatike 24/7 për klientët tuaj në Instagram, Messenger, WhatsApp dhe website. Kap informacionet e klientëve dhe njofton stafin kur nevojitet."
       },
       "ai-bookings": {
         "title": "Rezervime Automatike me AI | WEB LAUNCH",
@@ -2076,13 +2076,13 @@
       },
       "ai-assistant": {
         "hero": {
-          "title": "Asistent AI për Instagram, Messenger & Website",
+          "title": "Asistent AI për Instagram, Messenger, WhatsApp & Website",
           "subtitle": "Përgjigje automatike 24/7 për klientët tuaj — informacion biznesi, orare, menu, lokacion dhe më shumë",
           "cta": "Aktivizo Asistentin AI"
         },
         "problem": {
           "title": "Klientët Presin Përgjigje të Menjëhershme",
-          "description": "Çdo mesazh pa përgjigje është një klient i humbur. Bizneset humbasin mundësi sepse nuk mund të përgjigjen 24/7 në Instagram, Messenger dhe website.",
+          "description": "Çdo mesazh pa përgjigje është një klient i humbur. Bizneset humbasin mundësi sepse nuk mund të përgjigjen 24/7 në Instagram, Messenger, WhatsApp dhe website.",
           "painPoints": [
             "Mesazhe pa përgjigje gjatë natës dhe fundjavës",
             "Klientë që ikin te konkurrenca kur nuk marrin përgjigje",
@@ -2092,7 +2092,7 @@
         },
         "solution": {
           "title": "Asistenti Juaj AI që Punon 24/7",
-          "description": "Asistenti ynë AI përgjigjet menjëherë në Instagram, Messenger dhe website — jep informacion për biznesin, kap të dhënat e klientit dhe njofton pronarin.",
+          "description": "Asistenti ynë AI përgjigjet menjëherë në Instagram, Messenger, WhatsApp dhe website — jep informacion për biznesin, kap të dhënat e klientit dhe njofton pronarin.",
           "differentiators": [
             "Përgjigje të menjëhershme në çdo platformë",
             "Kap emrin dhe kontaktin e klientit automatikisht",
@@ -2129,7 +2129,7 @@
           {
             "icon": "Globe",
             "title": "Shumë Platforma",
-            "description": "Funksionon njëkohësisht në Instagram, Messenger dhe website-in tuaj."
+            "description": "Funksionon njëkohësisht në Instagram, Messenger, WhatsApp dhe website-in tuaj."
           }
         ],
         "features": {
@@ -2176,7 +2176,7 @@
             },
             {
               "title": "Integrim me Platformat",
-              "description": "Lidhim asistentin me Instagram, Messenger dhe website-in tuaj."
+              "description": "Lidhim asistentin me Instagram, Messenger, WhatsApp dhe website-in tuaj."
             },
             {
               "title": "Testim & Lansim",
@@ -2631,7 +2631,7 @@
         "lead-forms": "Formularët e Gjenerimit të Klientëve",
         "maintenance": "Mirëmbajtja e Faqes",
         "landing-pages": "Faqet e Zbritjes",
-        "ai-assistant": "Asistenti AI për Instagram, Messenger & Website",
+        "ai-assistant": "Asistenti AI për Instagram, Messenger, WhatsApp & Website",
         "ai-bookings": "Rezervime Automatike me AI",
         "ai-lead-followup": "Ndjekje e Menjëhershme e Lead-eve nga Reklamat"
       },
@@ -2916,6 +2916,97 @@
               "whatsapp": "WhatsApp",
               "purchase": "Bli",
               "other": "Tjetër"
+            }
+          }
+        },
+        "ai-assistant": {
+          "describe": "Përshkruani biznesin tuaj dhe çfarë shisni",
+          "platforms": "Në cilat platforma duhet të punojë asistenti?",
+          "commonQuestions": "Çfarë pyetjesh bëjnë zakonisht klientët?",
+          "websiteUrl": "URL e faqes (Opsionale)",
+          "websiteUrlPlaceholder": "https://shembull.com",
+          "tone": "Toni i asistentit",
+          "languages": "Cilat gjuhë duhet të flasë asistenti?",
+          "handoff": "Kur duhet ta kalojë asistenti te një njeri?",
+          "sections": {
+            "business": "Detajet e Biznesit",
+            "behavior": "Sjellja e Asistentit"
+          },
+          "options": {
+            "platforms": {
+              "instagram": "Instagram",
+              "messenger": "Messenger",
+              "whatsapp": "WhatsApp",
+              "website": "Faqe Interneti"
+            },
+            "tone": {
+              "formal": "Formal",
+              "friendly": "Miqësor",
+              "casual": "Rastësor"
+            },
+            "languages": {
+              "albanian": "Shqip",
+              "english": "Anglisht",
+              "german": "Gjermanisht"
+            }
+          }
+        },
+        "ai-bookings": {
+          "describe": "Përshkruani biznesin tuaj",
+          "services": "Çfarë shërbimesh ose terminesh ofroni?",
+          "currentMethod": "Si rezervojnë klientët aktualisht?",
+          "hours": "Orari i punës",
+          "hoursPlaceholder": "p.sh. Hën–Pre 09:00–17:00",
+          "duration": "Kohëzgjatja mesatare e terminit",
+          "durationPlaceholder": "p.sh. 30 min, 1 orë",
+          "platforms": "Në cilat platforma duhet të jetë e disponueshme rezervimi?",
+          "sections": {
+            "business": "Detajet e Biznesit",
+            "schedule": "Orari & Disponueshmëria"
+          },
+          "options": {
+            "currentMethod": {
+              "phone": "Telefon",
+              "email": "Email",
+              "social": "Rrjete Sociale",
+              "none": "Ende pa sistem"
+            },
+            "platforms": {
+              "instagram": "Instagram",
+              "messenger": "Messenger",
+              "whatsapp": "WhatsApp",
+              "website": "Faqe Interneti"
+            }
+          }
+        },
+        "ai-lead-followup": {
+          "describe": "Përshkruani biznesin tuaj dhe ofertën tuaj",
+          "leadSources": "Nga vijnë klientët e mundshëm?",
+          "responseTime": "Koha e dëshiruar e përgjigjes",
+          "channels": "Kanalet e ndjekjes",
+          "goal": "Cili është qëllimi i ndjekjes?",
+          "sections": {
+            "leads": "Informacione mbi Klientët e Mundshëm",
+            "followup": "Strategjia e Ndjekjes"
+          },
+          "options": {
+            "leadSources": {
+              "instagram": "Instagram",
+              "facebook": "Facebook",
+              "website": "Faqe Interneti",
+              "ads": "Reklama",
+              "referrals": "Referime"
+            },
+            "responseTime": {
+              "instant": "Menjëherë",
+              "within-hour": "Brenda 1 ore",
+              "same-day": "Brenda ditës"
+            },
+            "channels": {
+              "whatsapp": "WhatsApp",
+              "sms": "SMS",
+              "email": "Email",
+              "messenger": "Messenger"
             }
           }
         }
