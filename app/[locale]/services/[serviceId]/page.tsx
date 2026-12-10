@@ -13,15 +13,17 @@ import SolutionSection from '@/components/services/SolutionSection';
 import FeaturesSection from '@/components/services/FeaturesSection';
 import IdealClients from '@/components/services/IdealClients';
 import ServiceCTA from '@/components/services/ServiceCTA';
+import ServiceFaq from '@/components/services/ServiceFaq';
 
 import {
   allServiceIds,
   isValidServiceId,
   getServiceConfig,
 } from '@/lib/services/serviceData';
+import { buildServiceFaq, getFaqHeading } from '@/lib/services/faq';
 
 import { buildPageMetadata } from '@/lib/seo/alternates';
-import { buildServiceGraph } from '@/lib/seo/jsonLd';
+import { buildFaqGraph, buildServiceGraph } from '@/lib/seo/jsonLd';
 import { SITE_NAME } from '@/lib/seo/site';
 import JsonLd from '@/components/seo/JsonLd';
 import { locales } from '@/i18n';
@@ -102,6 +104,13 @@ export default async function ServiceDetailPage({
     additional: string[];
   };
 
+  const faqItems = buildServiceFaq(locale, {
+    name: t('hero.title'),
+    included: features.included,
+    idealFor: t.raw('idealFor') as { type: string; description: string }[],
+    steps: t.raw('process.steps') as { title: string }[],
+  });
+
   const serviceGraph = buildServiceGraph({
     locale,
     serviceId,
@@ -114,6 +123,7 @@ export default async function ServiceDetailPage({
   return (
     <>
       <JsonLd data={serviceGraph} />
+      <JsonLd data={buildFaqGraph(faqItems)} />
       <Navigation />
 
       <main className="pt-16 sm:pt-20">
@@ -153,6 +163,8 @@ export default async function ServiceDetailPage({
           steps={t.raw('process.steps')}
           heading={common('ourProcess')}
         />
+
+        <ServiceFaq heading={getFaqHeading(locale)} items={faqItems} />
 
         <ServiceCTA
           translations={t.raw('cta')}
