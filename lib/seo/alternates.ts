@@ -69,6 +69,14 @@ export function buildPageMetadata({
   description: string;
 }): Metadata {
   const alternates = buildLanguageAlternates(locale, pathname);
+  // A page-level openGraph object replaces the layout's file-based image, so every
+  // page points at its locale's share image explicitly (app/[locale]/opengraph-image).
+  const shareImage = {
+    url: `/${isSupportedLocale(locale) ? locale : DEFAULT_LOCALE}/opengraph-image`,
+    width: 1200,
+    height: 630,
+    alt: `${SITE_NAME} — ${title}`,
+  };
 
   return {
     title,
@@ -81,12 +89,14 @@ export function buildPageMetadata({
       siteName: SITE_NAME,
       url: alternates.canonical as string,
       locale: localeOg(locale),
+      images: [shareImage],
       alternateLocale: locales
         .filter((l) => l !== locale)
         .map((l) => localeOg(l)),
     },
     twitter: {
-      card: 'summary',
+      card: 'summary_large_image',
+      images: [shareImage.url],
       title,
       description,
     },

@@ -21,7 +21,20 @@ export function buildSiteGraph(locale: string): JsonLdNode {
         '@type': 'ProfessionalService',
         '@id': ORGANIZATION_ID,
         name: SITE_NAME,
+        alternateName: 'WebLaunch',
+        description:
+          'WEB LAUNCH is a digital agency based in Prishtina, Kosovo, offering website development, logo and branding, SEO, Google Business Profile optimization, social media management, Facebook and Instagram advertising, business email, landing pages, website maintenance and AI assistants for businesses.',
         url: SITE_URL,
+        knowsAbout: [
+          'Website development',
+          'Logo design and branding',
+          'Search engine optimization',
+          'Google Business Profile optimization',
+          'Social media management',
+          'Facebook and Instagram advertising',
+          'Landing pages',
+          'AI chat assistants',
+        ],
         logo: absoluteUrl(BUSINESS.logoPath),
         image: absoluteUrl(BUSINESS.logoPath),
         email: BUSINESS.email,
@@ -107,6 +120,19 @@ export function buildServiceGraph({
         ],
       },
     ],
+  };
+}
+
+/** FAQPage graph mirroring the FAQ that is visibly rendered on the page. */
+export function buildFaqGraph(items: { question: string; answer: string }[]): JsonLdNode {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: items.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
   };
 }
 
