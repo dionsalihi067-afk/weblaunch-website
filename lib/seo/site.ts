@@ -45,7 +45,7 @@ export const BUSINESS = {
   instagramUrl: 'https://instagram.com/getweblaunch',
   locality: 'Prishtinë',
   countryCode: 'XK',
-  logoPath: '/assets/favicon-512.png',
+  logoPath: '/assets/icons/icon-512.png',
 } as const;
 
 /** Indexable routes (without locale prefix). Redirect-only routes are excluded. */
