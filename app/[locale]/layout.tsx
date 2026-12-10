@@ -15,10 +15,11 @@ export const metadata: Metadata = {
   applicationName: SITE_NAME,
   icons: {
     icon: [
-      { url: '/assets/favicon-32.png', sizes: '32x32', type: 'image/png' },
-      { url: '/assets/favicon-192.png', sizes: '192x192', type: 'image/png' },
+      { url: '/assets/icons/icon-32.png', sizes: '32x32', type: 'image/png' },
+      { url: '/assets/icons/icon-48.png', sizes: '48x48', type: 'image/png' },
+      { url: '/assets/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
     ],
-    apple: [{ url: '/assets/favicon-192.png', sizes: '192x192' }],
+    apple: [{ url: '/assets/icons/apple-touch-icon.png', sizes: '180x180' }],
   },
 };
 
