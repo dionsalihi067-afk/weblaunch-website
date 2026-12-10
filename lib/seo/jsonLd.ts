@@ -32,6 +32,7 @@ export function buildSiteGraph(locale: string): JsonLdNode {
           addressLocality: BUSINESS.locality,
           addressCountry: BUSINESS.countryCode,
         },
+        areaServed: { '@type': 'Country', name: 'Kosovo' },
         contactPoint: {
           '@type': 'ContactPoint',
           contactType: 'customer service',
