@@ -3,6 +3,7 @@ import { NextIntlClientProvider } from 'next-intl';
 import { getMessages, setRequestLocale } from 'next-intl/server';
 import { Plus_Jakarta_Sans, Space_Grotesk } from 'next/font/google';
 
+import GoogleAnalytics from '@/components/analytics/GoogleAnalytics';
 import JsonLd from '@/components/seo/JsonLd';
 import { buildSiteGraph } from '@/lib/seo/jsonLd';
 import { SITE_NAME, SITE_URL, localeLanguageTag } from '@/lib/seo/site';
@@ -61,6 +62,7 @@ export default async function LocaleLayout({
         <NextIntlClientProvider locale={locale} messages={messages} timeZone="Europe/Belgrade">
           {children}
         </NextIntlClientProvider>
+        <GoogleAnalytics />
       </body>
     </html>
   );
