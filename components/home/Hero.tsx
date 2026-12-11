@@ -74,12 +74,11 @@ export default function Hero() {
 
           <motion.div
             {...fade(0.34)}
-            className="mt-10 grid grid-cols-2 gap-3 sm:mt-14 sm:gap-4 md:mt-20 md:grid-cols-4 md:gap-6"
+            className="mt-10 grid grid-cols-3 gap-3 sm:mt-14 sm:gap-4 md:mt-20 md:gap-6"
           >
             {[
               { number: t('stats.projectsValue'), label: t('stats.projects') },
               { number: t('stats.languagesValue'), label: t('stats.languages') },
-              { number: t('stats.satisfactionValue'), label: t('stats.satisfaction') },
               { number: t('stats.supportValue'), label: t('stats.support') },
             ].map((stat, index) => (
               <div

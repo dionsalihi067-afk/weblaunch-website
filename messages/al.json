@@ -21,12 +21,10 @@
         "secondary": "Eksploro Shërbimet"
       },
       "stats": {
-        "projectsValue": "4",
-        "projects": "Projekte në Portfolio",
+        "projectsValue": "6",
+        "projects": "Projekte të Realizuara",
         "languagesValue": "7",
         "languages": "Gjuhë të Mbështetura",
-        "satisfactionValue": "1:1",
-        "satisfaction": "Komunikim Direkt me Themeluesin",
         "supportValue": "24/7",
         "support": "Mbështetje e Disponueshme"
       }
@@ -2492,7 +2490,7 @@
       "title": "Pse Bizneset Zgjedhin WEB LAUNCH",
       "international": "Arritje Ndërkombëtare: Ofrojmë zgjidhje në të gjitha gjuhët për klientë në mbarë botën",
       "fullService": "Zgjidhje me Shërbim të Plotë: Gjithçka që ju nevojitet nën një çati",
-      "provenTrack": "Projekte reale në portfolio, me komunikim direkt me themeluesin",
+      "provenTrack": "6 projekte të realizuara deri më tani",
       "modernTech": "Teknologji Moderne: Ndërtuar me mjetet dhe kornizat më të fundit",
       "ongoingSupport": "Mbështetje e Vazhdueshme: Jemi këtu për ju edhe shumë kohë pas lansimit"
     }

@@ -21,12 +21,10 @@
         "secondary": "Hizmetleri Keşfedin"
       },
       "stats": {
-        "projectsValue": "4",
-        "projects": "Portföydeki Proje",
+        "projectsValue": "6",
+        "projects": "Tamamlanan Proje",
         "languagesValue": "7",
         "languages": "Desteklenen Dil",
-        "satisfactionValue": "1:1",
-        "satisfaction": "Kurucuyla Doğrudan İletişim",
         "supportValue": "24/7",
         "support": "Destek Mevcut"
       }
@@ -2492,7 +2490,7 @@
       "title": "İşletmeler Neden WEB LAUNCH'u Seçiyor",
       "international": "Uluslararası Erişim: Dünya çapındaki müşteriler için tüm dillerde çözümler",
       "fullService": "Tam Hizmet Çözümleri: İhtiyacınız olan her şey tek çatı altında",
-      "provenTrack": "Portföyde gerçek projeler, kurucuyla doğrudan iletişim",
+      "provenTrack": "Şimdiye kadar 6 tamamlanmış proje",
       "modernTech": "Modern Teknoloji: En son araçlar ve framework'lerle inşa edildi",
       "ongoingSupport": "Sürekli Destek: Lansmantan çok sonra da sizin için buradayız"
     }
