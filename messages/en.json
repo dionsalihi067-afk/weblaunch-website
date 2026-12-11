@@ -21,12 +21,12 @@
         "secondary": "Explore Services"
       },
       "stats": {
-        "projectsValue": "30+",
-        "projects": "Projects Completed",
-        "languagesValue": "9+",
+        "projectsValue": "4",
+        "projects": "Projects in Portfolio",
+        "languagesValue": "7",
         "languages": "Supported Languages",
-        "satisfactionValue": "99%",
-        "satisfaction": "Client Satisfaction",
+        "satisfactionValue": "1:1",
+        "satisfaction": "Direct Contact with the Founder",
         "supportValue": "24/7",
         "support": "Support Available"
       }
@@ -2931,7 +2931,7 @@
       "title": "Why Businesses Choose WEB LAUNCH",
       "international": "International Reach: Providing solutions in all languages for clients worldwide",
       "fullService": "Full-Service Solutions: Everything you need under one roof",
-      "provenTrack": "Proven Track Record: 30+ successful projects delivered",
+      "provenTrack": "Real projects in our portfolio, with direct contact with the founder",
       "modernTech": "Modern Technology: Built with the latest tools and frameworks",
       "ongoingSupport": "Ongoing Support: We're here for you long after launch"
     }
