@@ -44,6 +44,7 @@ export const BUSINESS = {
   telephone: '+383 45 949 507',
   instagramUrl: 'https://instagram.com/getweblaunch',
   locality: 'Prishtinë',
+  postalCode: '10000',
   countryCode: 'XK',
   logoPath: '/assets/icons/icon-512.png',
 } as const;
