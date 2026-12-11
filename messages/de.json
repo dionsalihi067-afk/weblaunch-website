@@ -21,12 +21,10 @@
         "secondary": "Services erkunden"
       },
       "stats": {
-        "projectsValue": "4",
-        "projects": "Projekte im Portfolio",
+        "projectsValue": "6",
+        "projects": "Abgeschlossene Projekte",
         "languagesValue": "7",
         "languages": "Unterstützte Sprachen",
-        "satisfactionValue": "1:1",
-        "satisfaction": "Direkter Kontakt zum Gründer",
         "supportValue": "24/7",
         "support": "Support verfügbar"
       }
@@ -2492,7 +2490,7 @@
       "title": "Warum Unternehmen WEB LAUNCH wählen",
       "international": "Internationale Reichweite: Lösungen in allen Sprachen für Kunden weltweit",
       "fullService": "Full-Service-Lösungen: Alles, was Sie brauchen, unter einem Dach",
-      "provenTrack": "Echte Projekte im Portfolio, mit direktem Kontakt zum Gründer",
+      "provenTrack": "Bisher 6 umgesetzte Projekte",
       "modernTech": "Moderne Technologie: Gebaut mit den neuesten Tools und Frameworks",
       "ongoingSupport": "Fortlaufender Support: Wir sind auch lange nach dem Launch für Sie da"
     }
